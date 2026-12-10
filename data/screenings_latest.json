@@ -1,124 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "theater": "METROGRAPH",
-    "title": "Les rendez-vous d'Anna",
-    "director": "Chantal  Akerman",
-    "year": "1978",
-    "link": "https://metrograph.com/film/9999004850-les-rendez-vous-danna/",
-    "showtimes": [
-      "5:00pm"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/les-rendez-vous-danna/",
-    "genres": [
-      "drama"
-    ],
-    "runtime_mins": 128,
-    "rating": 4.1,
-    "rating_count": 17343,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/7/9/0/1/77901-the-meetings-of-anna-0-600-0-900-crop.jpg?v=95412557ba"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "METROGRAPH",
-    "title": "The Ascent",
-    "director": "Larisa  Shepitko",
-    "year": "1977",
-    "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31597",
-    "showtimes": [
-      "5:00pm"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/the-ascent/",
-    "genres": [
-      "drama",
-      "war"
-    ],
-    "runtime_mins": 110,
-    "rating": 4.44,
-    "rating_count": 57930,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/5/4/6/6/15466-the-ascent-0-600-0-900-crop.jpg?v=23f005183e"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "METROGRAPH",
-    "title": "Autumn Sonata",
-    "director": "Ingmar Bergman",
-    "year": "1978",
-    "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31599",
-    "showtimes": [
-      "7:25pm"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/autumn-sonata/",
-    "genres": [
-      "drama"
-    ],
-    "runtime_mins": 93,
-    "rating": 4.5,
-    "rating_count": 175696,
-    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/dr/d3/nw/gv/m4I32itPMlRWqWJamFAwFDbrBXp-0-600-0-900-crop.jpg?v=45433653ca"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "METROGRAPH",
-    "title": "Tickets",
-    "director": "Abbas Kiarostami, Ken Loach, Ermanno Olmi",
-    "year": "2005",
-    "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31601",
-    "showtimes": [
-      "7:30pm"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/tickets/",
-    "genres": [
-      "comedy",
-      "drama"
-    ],
-    "runtime_mins": 109,
-    "rating": 3.55,
-    "rating_count": 1456,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/9/0/1/8901-tickets-0-600-0-900-crop.jpg?v=6f79e45021"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "METROGRAPH",
-    "title": "Taxi Driver",
-    "director": "Martin Scorsese",
-    "year": "1976",
-    "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31600",
-    "showtimes": [
-      "9:30pm"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/taxi-driver/",
-    "genres": [
-      "crime",
-      "drama"
-    ],
-    "runtime_mins": 114,
-    "rating": 4.1,
-    "rating_count": 2680764,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/9/4/7/51947-taxi-driver-0-600-0-900-crop.jpg?v=3ae07cca2d"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "METROGRAPH",
-    "title": "Slither",
-    "director": "Howard Zieff",
-    "year": "1973",
-    "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31602",
-    "showtimes": [
-      "9:45pm"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/slither-1973/",
-    "genres": [
-      "comedy",
-      "crime",
-      "thriller"
-    ],
-    "runtime_mins": 97,
-    "rating": 3.29,
-    "rating_count": 1443,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/3/7/0/4/73704-slither-0-600-0-900-crop.jpg?v=0c5f50b094"
-  },
-  {
     "date": "2026-12-10",
     "theater": "METROGRAPH",
     "title": "Wallace & Gromit: The Classic Shorts",
@@ -170,7 +51,7 @@
     ],
     "runtime_mins": 88,
     "rating": 4.19,
-    "rating_count": 327026,
+    "rating_count": 327178,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/5/7/0/51570-rashomon-0-600-0-900-crop.jpg?v=f8eb7c45da"
   },
   {
@@ -189,7 +70,7 @@
     ],
     "runtime_mins": 149,
     "rating": 4.27,
-    "rating_count": 106954,
+    "rating_count": 107004,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/6/6/1/8/36618-the-sacrifice-0-600-0-900-crop.jpg?v=abe0768e2a"
   },
   {
@@ -209,7 +90,7 @@
     ],
     "runtime_mins": 68,
     "rating": 3.81,
-    "rating_count": 52731,
+    "rating_count": 52752,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/9/0/5/4/39054-detour-0-600-0-900-crop.jpg?v=1a4eb74a91"
   },
   {
@@ -229,7 +110,7 @@
     ],
     "runtime_mins": 67,
     "rating": 3.85,
-    "rating_count": 140296,
+    "rating_count": 140347,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/3/6/0/2/23602-tetsuo-the-iron-man-0-600-0-900-crop.jpg?v=7db3db7b0d"
   },
   {
@@ -250,7 +131,7 @@
     ],
     "runtime_mins": 134,
     "rating": 4.12,
-    "rating_count": 509802,
+    "rating_count": 510129,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/25/5e/r1/3t/z6yhgEzGUJaBBgAxoyggRzwLnVM-0-600-0-900-crop.jpg?v=49d0ffd43f"
   },
   {
@@ -287,7 +168,7 @@
     ],
     "runtime_mins": 162,
     "rating": 4.38,
-    "rating_count": 423404,
+    "rating_count": 423602,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/2/51062-stalker-0-600-0-900-crop.jpg?v=97d71ac60e"
   },
   {
@@ -306,7 +187,7 @@
     ],
     "runtime_mins": 126,
     "rating": 3.78,
-    "rating_count": 24021,
+    "rating_count": 24027,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/7/7/9/1/5/877915-afternoons-of-solitude-0-600-0-900-crop.jpg?v=d81a720146"
   },
   {
@@ -326,7 +207,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.61,
-    "rating_count": 4213,
+    "rating_count": 4214,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/3/8/6/6/43866-keane-0-600-0-900-crop.jpg?v=70e8f716df"
   },
   {
@@ -346,7 +227,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.59,
-    "rating_count": 1419,
+    "rating_count": 1435,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
   },
   {
@@ -366,8 +247,8 @@
       "thriller"
     ],
     "runtime_mins": 99,
-    "rating": 3.8,
-    "rating_count": 7299,
+    "rating": 3.81,
+    "rating_count": 7576,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/7/8/4/1467784-chronovisor-0-600-0-900-crop.jpg?v=50c00b9581"
   },
   {
@@ -387,7 +268,7 @@
     ],
     "runtime_mins": 130,
     "rating": 3.61,
-    "rating_count": 20323,
+    "rating_count": 20324,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/1/5/6/7/5/315675-nocturama-0-600-0-900-crop.jpg?v=436818bce6"
   },
   {
@@ -425,7 +306,7 @@
     ],
     "runtime_mins": 129,
     "rating": 3.2,
-    "rating_count": 597704,
+    "rating_count": 597986,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/5/1/6/51516-the-matrix-revolutions-0-600-0-900-crop.jpg?v=919dceb0be"
   },
   {
@@ -445,7 +326,7 @@
     ],
     "runtime_mins": 127,
     "rating": 4.13,
-    "rating_count": 2565448,
+    "rating_count": 2566683,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/1g/zz/ez/d8/yyCKYaW908ZbpexpnBJ3p8o87HA-0-600-0-900-crop.jpg?v=19a50874d0"
   },
   {
@@ -465,7 +346,7 @@
     ],
     "runtime_mins": 109,
     "rating": 3.66,
-    "rating_count": 3979,
+    "rating_count": 3981,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/2/8/7/1/72871-the-power-of-kangwon-province-0-600-0-900-crop.jpg?v=18f5a30548"
   },
   {
@@ -485,7 +366,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.59,
-    "rating_count": 1419,
+    "rating_count": 1435,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
   },
   {
@@ -505,7 +386,7 @@
     ],
     "runtime_mins": 94,
     "rating": 3.85,
-    "rating_count": 5027,
+    "rating_count": 5031,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/9/0/7/7/79077-chronicle-of-anna-magdalena-bach-0-600-0-900-crop.jpg?v=98d7abde11"
   },
   {
@@ -613,7 +494,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.41,
-    "rating_count": 7767,
+    "rating_count": 7772,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/7/2/5/4/97254-wolf-s-hole-0-600-0-900-crop.jpg?v=b0825bb89e"
   },
   {
@@ -634,7 +515,7 @@
     ],
     "runtime_mins": 129,
     "rating": 3.2,
-    "rating_count": 597704,
+    "rating_count": 597986,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/5/1/6/51516-the-matrix-revolutions-0-600-0-900-crop.jpg?v=919dceb0be"
   },
   {
@@ -654,7 +535,7 @@
     ],
     "runtime_mins": 117,
     "rating": 3.02,
-    "rating_count": 233212,
+    "rating_count": 233314,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/8/6/5/48865-salo-or-the-120-days-of-sodom-0-600-0-900-crop.jpg?v=d44ef57732"
   },
   {
@@ -708,7 +589,7 @@
     ],
     "runtime_mins": 87,
     "rating": 3.86,
-    "rating_count": 4661,
+    "rating_count": 4668,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/2/5/4/0/52540-7-women-0-600-0-900-crop.jpg?v=d3734949da"
   },
   {
@@ -744,7 +625,7 @@
     ],
     "runtime_mins": 126,
     "rating": 3.78,
-    "rating_count": 24021,
+    "rating_count": 24027,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/7/7/9/1/5/877915-afternoons-of-solitude-0-600-0-900-crop.jpg?v=d81a720146"
   },
   {
@@ -816,7 +697,7 @@
     ],
     "runtime_mins": 137,
     "rating": 3.1,
-    "rating_count": 158521,
+    "rating_count": 158593,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/4/6/2/6/9/446269-the-empty-man-0-600-0-900-crop.jpg?v=d9ee98bd77"
   },
   {
@@ -855,7 +736,7 @@
     ],
     "runtime_mins": 113,
     "rating": 3.96,
-    "rating_count": 25474,
+    "rating_count": 25479,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/9/3/8/6/1/293861-kaili-blues-0-600-0-900-crop.jpg?v=b442d856ad"
   },
   {
@@ -875,7 +756,7 @@
     ],
     "runtime_mins": 113,
     "rating": 3.96,
-    "rating_count": 25474,
+    "rating_count": 25479,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/9/3/8/6/1/293861-kaili-blues-0-600-0-900-crop.jpg?v=b442d856ad"
   },
   {
@@ -913,7 +794,7 @@
     ],
     "runtime_mins": 88,
     "rating": 4.19,
-    "rating_count": 327026,
+    "rating_count": 327178,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/5/7/0/51570-rashomon-0-600-0-900-crop.jpg?v=f8eb7c45da"
   },
   {
@@ -950,7 +831,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.59,
-    "rating_count": 1419,
+    "rating_count": 1435,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
   },
   {
@@ -971,7 +852,7 @@
     ],
     "runtime_mins": 99,
     "rating": 2.98,
-    "rating_count": 2545,
+    "rating_count": 2552,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/6/4/1/1464641-zi-1-0-600-0-900-crop.jpg?v=1c848e34c1"
   },
   {
@@ -1007,7 +888,7 @@
     ],
     "runtime_mins": 90,
     "rating": 4.1,
-    "rating_count": 37688,
+    "rating_count": 37711,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/3/3/8/2/73382-news-from-home-0-600-0-900-crop.jpg?v=ba20a839c0"
   },
   {
@@ -1026,7 +907,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.81,
-    "rating_count": 54194,
+    "rating_count": 54215,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/6/0/4/8/516048-compartment-no-6-0-600-0-900-crop.jpg?v=df9397c47f"
   },
   {
@@ -1045,7 +926,7 @@
     ],
     "runtime_mins": 149,
     "rating": 4.27,
-    "rating_count": 106954,
+    "rating_count": 107004,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/6/6/1/8/36618-the-sacrifice-0-600-0-900-crop.jpg?v=abe0768e2a"
   },
   {
@@ -1065,7 +946,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.59,
-    "rating_count": 1419,
+    "rating_count": 1435,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
   },
   {
@@ -1085,7 +966,7 @@
     ],
     "runtime_mins": 114,
     "rating": 4.1,
-    "rating_count": 2680764,
+    "rating_count": 2682152,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/9/4/7/51947-taxi-driver-0-600-0-900-crop.jpg?v=3ae07cca2d"
   },
   {
@@ -1104,7 +985,7 @@
     ],
     "runtime_mins": 68,
     "rating": 3.83,
-    "rating_count": 3045,
+    "rating_count": 3049,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/5/5/6/4/15564-wild-boys-of-the-road-0-600-0-900-crop.jpg?v=e46670c6f3"
   },
   {
@@ -1125,7 +1006,7 @@
     ],
     "runtime_mins": 134,
     "rating": 4.12,
-    "rating_count": 509802,
+    "rating_count": 510129,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/25/5e/r1/3t/z6yhgEzGUJaBBgAxoyggRzwLnVM-0-600-0-900-crop.jpg?v=49d0ffd43f"
   },
   {
@@ -1161,7 +1042,7 @@
     ],
     "runtime_mins": 139,
     "rating": 4.24,
-    "rating_count": 43414,
+    "rating_count": 43484,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/7/5/2/4/17524-poetry-0-600-0-900-crop.jpg?v=3dcf186b9f"
   },
   {
@@ -1181,7 +1062,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.59,
-    "rating_count": 1419,
+    "rating_count": 1435,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
   },
   {
@@ -1201,7 +1082,7 @@
     ],
     "runtime_mins": 146,
     "rating": 3.71,
-    "rating_count": 2839,
+    "rating_count": 2844,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/3/1/9/1/63191-the-inugamis-0-600-0-900-crop.jpg?v=dac7f3cc42"
   },
   {
@@ -1221,7 +1102,7 @@
     ],
     "runtime_mins": 127,
     "rating": 4.13,
-    "rating_count": 2565448,
+    "rating_count": 2566683,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/1g/zz/ez/d8/yyCKYaW908ZbpexpnBJ3p8o87HA-0-600-0-900-crop.jpg?v=19a50874d0"
   },
   {
@@ -1241,7 +1122,7 @@
     ],
     "runtime_mins": 137,
     "rating": 4.09,
-    "rating_count": 1648538,
+    "rating_count": 1649501,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/8/6/7/51867-a-clockwork-orange-0-600-0-900-crop.jpg?v=d6d5407b50"
   },
   {
@@ -1278,7 +1159,7 @@
     ],
     "runtime_mins": 112,
     "rating": 3.75,
-    "rating_count": 21992,
+    "rating_count": 21998,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/2/7/9/0/52790-daughters-of-the-dust-0-600-0-900-crop.jpg?v=85a7f36e22"
   },
   {
@@ -1298,7 +1179,7 @@
     ],
     "runtime_mins": 117,
     "rating": 3.02,
-    "rating_count": 233212,
+    "rating_count": 233314,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/8/6/5/48865-salo-or-the-120-days-of-sodom-0-600-0-900-crop.jpg?v=d44ef57732"
   },
   {
@@ -1318,7 +1199,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.59,
-    "rating_count": 1419,
+    "rating_count": 1435,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
   },
   {
@@ -1354,7 +1235,7 @@
     ],
     "runtime_mins": 86,
     "rating": 3.8,
-    "rating_count": 13204,
+    "rating_count": 13211,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/8/0/7/8/28078-chinese-roulette-0-600-0-900-crop.jpg?v=94b78f22b1"
   },
   {
@@ -1373,7 +1254,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.81,
-    "rating_count": 90693,
+    "rating_count": 90747,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/1/9/5/45195-millennium-mambo-0-600-0-900-crop.jpg?v=0ef842bc87"
   },
   {
@@ -1393,8 +1274,8 @@
       "thriller"
     ],
     "runtime_mins": 99,
-    "rating": 3.8,
-    "rating_count": 7299,
+    "rating": 3.81,
+    "rating_count": 7576,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/7/8/4/1467784-chronovisor-0-600-0-900-crop.jpg?v=50c00b9581"
   },
   {
@@ -1415,7 +1296,7 @@
     ],
     "runtime_mins": 96,
     "rating": 4.08,
-    "rating_count": 199225,
+    "rating_count": 199377,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/8/6/6/50866-godzilla-0-600-0-900-crop.jpg?v=2b549c08f0"
   },
   {
@@ -1435,7 +1316,7 @@
     ],
     "runtime_mins": 93,
     "rating": 4.14,
-    "rating_count": 219467,
+    "rating_count": 219598,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/kj/2i/dj/q6/jQuRu615tCfZKJzGCKzGbuIsfmP-0-600-0-900-crop.jpg?v=89036aefa7"
   },
   {
@@ -1455,7 +1336,7 @@
     ],
     "runtime_mins": 125,
     "rating": 4.02,
-    "rating_count": 35044,
+    "rating_count": 35065,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/9/3/1/2/29312-imitation-of-life-0-600-0-900-crop.jpg?v=3ca7c6cf64"
   },
   {
@@ -1476,7 +1357,7 @@
     ],
     "runtime_mins": 188,
     "rating": 4.4,
-    "rating_count": 82012,
+    "rating_count": 82098,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/5/3/6/48536-fanny-alexander-0-600-0-900-crop.jpg?v=7a54d11e04"
   },
   {
@@ -1515,7 +1396,7 @@
     ],
     "runtime_mins": 85,
     "rating": 3.59,
-    "rating_count": 4386,
+    "rating_count": 4406,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/7/5/4/3/5/1375435-the-day-she-returns-0-600-0-900-crop.jpg?v=3b142d62a2"
   },
   {
@@ -1535,7 +1416,7 @@
     ],
     "runtime_mins": 98,
     "rating": 3.61,
-    "rating_count": 49526,
+    "rating_count": 49546,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/7x/ox/ux/z9/p2bjagPNjohe0SyRnCjnNxqnej4-0-600-0-900-crop.jpg?v=f5f5b71721"
   },
   {
@@ -1555,7 +1436,7 @@
     ],
     "runtime_mins": 126,
     "rating": 3.6,
-    "rating_count": 559802,
+    "rating_count": 560112,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/0/9/51709-batman-returns-0-600-0-900-crop.jpg?v=810ef07957"
   },
   {
@@ -1576,7 +1457,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.27,
-    "rating_count": 177538,
+    "rating_count": 177626,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/0/25650-sorcerer-0-600-0-900-crop.jpg?v=8dd4d17006"
   },
   {
@@ -1596,7 +1477,7 @@
     ],
     "runtime_mins": 94,
     "rating": 3.85,
-    "rating_count": 5027,
+    "rating_count": 5031,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/9/0/7/7/79077-chronicle-of-anna-magdalena-bach-0-600-0-900-crop.jpg?v=98d7abde11"
   },
   {
@@ -1619,7 +1500,7 @@
     ],
     "runtime_mins": 86,
     "rating": 4.06,
-    "rating_count": 418446,
+    "rating_count": 420207,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
@@ -1639,7 +1520,7 @@
     ],
     "runtime_mins": 125,
     "rating": 4.32,
-    "rating_count": 79275,
+    "rating_count": 79339,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/6/4/9/48649-pather-panchali-0-600-0-900-crop.jpg?v=55ae5de64b"
   },
   {
@@ -1710,7 +1591,7 @@
     ],
     "runtime_mins": 109,
     "rating": 3.66,
-    "rating_count": 3979,
+    "rating_count": 3981,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/2/8/7/1/72871-the-power-of-kangwon-province-0-600-0-900-crop.jpg?v=18f5a30548"
   },
   {
@@ -1731,7 +1612,7 @@
     ],
     "runtime_mins": 99,
     "rating": 3.81,
-    "rating_count": 48637,
+    "rating_count": 48700,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/4/1/1/42411-metropolitan-0-600-0-900-crop.jpg?v=cc125fb022"
   },
   {
@@ -1750,7 +1631,7 @@
     ],
     "runtime_mins": 85,
     "rating": 3.59,
-    "rating_count": 4386,
+    "rating_count": 4406,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/7/5/4/3/5/1375435-the-day-she-returns-0-600-0-900-crop.jpg?v=3b142d62a2"
   },
   {
@@ -1806,7 +1687,7 @@
     ],
     "runtime_mins": 189,
     "rating": 4.23,
-    "rating_count": 680338,
+    "rating_count": 680833,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/2/8/51728-magnolia-0-600-0-900-crop.jpg?v=178b5e5c17"
   },
   {
@@ -1826,7 +1707,7 @@
     ],
     "runtime_mins": 162,
     "rating": 4.38,
-    "rating_count": 423404,
+    "rating_count": 423602,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/2/51062-stalker-0-600-0-900-crop.jpg?v=97d71ac60e"
   },
   {
@@ -1848,7 +1729,7 @@
     ],
     "runtime_mins": 84,
     "rating": 3.93,
-    "rating_count": 1080109,
+    "rating_count": 1080724,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/qw/zu/zk/ky/iLe8yMOF5we6lvYbKLHzho7ATQk-0-600-0-900-crop.jpg?v=c4c6ebbfa3"
   },
   {
@@ -1890,7 +1771,7 @@
     ],
     "runtime_mins": 119,
     "rating": 3.92,
-    "rating_count": 12372,
+    "rating_count": 12381,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/8e/6w/yv/pk/jDS2ynVUcyUJzVg4ffzn9MFqVrD-0-600-0-900-crop.jpg?v=c57f442272"
   },
   {
@@ -1972,7 +1853,7 @@
     ],
     "runtime_mins": 115,
     "rating": 3.58,
-    "rating_count": 213114,
+    "rating_count": 213327,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/nx/m3/w5/qo/nZ4XAOXaNHgyVRmmnlxzkjgVr9u-0-600-0-900-crop.jpg?v=dbea2601c4"
   },
   {
@@ -1991,7 +1872,7 @@
     ],
     "runtime_mins": 85,
     "rating": 3.59,
-    "rating_count": 4386,
+    "rating_count": 4406,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/7/5/4/3/5/1375435-the-day-she-returns-0-600-0-900-crop.jpg?v=3b142d62a2"
   },
   {
@@ -2012,7 +1893,7 @@
     ],
     "runtime_mins": 96,
     "rating": 4.08,
-    "rating_count": 199225,
+    "rating_count": 199377,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/8/6/6/50866-godzilla-0-600-0-900-crop.jpg?v=2b549c08f0"
   },
   {
@@ -2050,7 +1931,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.27,
-    "rating_count": 177538,
+    "rating_count": 177626,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/0/25650-sorcerer-0-600-0-900-crop.jpg?v=8dd4d17006"
   },
   {
@@ -2071,7 +1952,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.82,
-    "rating_count": 127213,
+    "rating_count": 127259,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/8/1/2/51812-king-kong-0-600-0-900-crop.jpg?v=a05d839067"
   },
   {
@@ -2093,7 +1974,7 @@
     ],
     "runtime_mins": 84,
     "rating": 3.93,
-    "rating_count": 1080109,
+    "rating_count": 1080724,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/qw/zu/zk/ky/iLe8yMOF5we6lvYbKLHzho7ATQk-0-600-0-900-crop.jpg?v=c4c6ebbfa3"
   },
   {
@@ -2115,7 +1996,7 @@
     ],
     "runtime_mins": 69,
     "rating": 3.81,
-    "rating_count": 166473,
+    "rating_count": 166535,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/8/44758-the-land-before-time-0-600-0-900-crop.jpg?v=9a583dc0d2"
   },
   {
@@ -2136,7 +2017,7 @@
     ],
     "runtime_mins": 91,
     "rating": 3.96,
-    "rating_count": 44559,
+    "rating_count": 44601,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/6/9/0/49690-the-thin-man-0-600-0-900-crop.jpg?v=4a11ac4922"
   },
   {
@@ -2157,7 +2038,7 @@
     ],
     "runtime_mins": 95,
     "rating": 4.14,
-    "rating_count": 111881,
+    "rating_count": 111930,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/2/0/1/51201-the-gold-rush-0-600-0-900-crop.jpg?v=02492191ed"
   },
   {
@@ -2177,7 +2058,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.59,
-    "rating_count": 1419,
+    "rating_count": 1435,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
   },
   {
@@ -2213,7 +2094,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 98359,
+    "rating_count": 98420,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/1/5/9/1/41591-black-narcissus-0-600-0-900-crop.jpg?v=2d4ebdd2a1"
   },
   {
@@ -2233,7 +2114,7 @@
     ],
     "runtime_mins": 93,
     "rating": 4.14,
-    "rating_count": 219467,
+    "rating_count": 219598,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/kj/2i/dj/q6/jQuRu615tCfZKJzGCKzGbuIsfmP-0-600-0-900-crop.jpg?v=89036aefa7"
   },
   {
@@ -2270,7 +2151,7 @@
     ],
     "runtime_mins": 114,
     "rating": 3.86,
-    "rating_count": 27061,
+    "rating_count": 27095,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/4/1/2/46412-a-tale-of-winter-0-600-0-900-crop.jpg?v=e82596f922"
   },
   {
@@ -2293,7 +2174,7 @@
     ],
     "runtime_mins": 86,
     "rating": 4.06,
-    "rating_count": 418446,
+    "rating_count": 420207,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
@@ -2315,7 +2196,7 @@
     ],
     "runtime_mins": 69,
     "rating": 3.81,
-    "rating_count": 166473,
+    "rating_count": 166535,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/8/44758-the-land-before-time-0-600-0-900-crop.jpg?v=9a583dc0d2"
   },
   {
@@ -2353,7 +2234,7 @@
     ],
     "runtime_mins": 86,
     "rating": 4.19,
-    "rating_count": 2246938,
+    "rating_count": 2247983,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/7/5/6/47756-my-neighbor-totoro-0-600-0-900-crop.jpg?v=749abe71ad"
   },
   {
@@ -2373,7 +2254,7 @@
     ],
     "runtime_mins": 125,
     "rating": 4.02,
-    "rating_count": 35044,
+    "rating_count": 35065,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/9/3/1/2/29312-imitation-of-life-0-600-0-900-crop.jpg?v=3ca7c6cf64"
   },
   {
@@ -2411,7 +2292,7 @@
     ],
     "runtime_mins": 99,
     "rating": 3.81,
-    "rating_count": 48637,
+    "rating_count": 48700,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/4/1/1/42411-metropolitan-0-600-0-900-crop.jpg?v=cc125fb022"
   },
   {
@@ -2432,7 +2313,7 @@
     ],
     "runtime_mins": 91,
     "rating": 3.96,
-    "rating_count": 44559,
+    "rating_count": 44601,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/6/9/0/49690-the-thin-man-0-600-0-900-crop.jpg?v=4a11ac4922"
   },
   {
@@ -2452,7 +2333,7 @@
     ],
     "runtime_mins": 126,
     "rating": 3.6,
-    "rating_count": 559802,
+    "rating_count": 560112,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/0/9/51709-batman-returns-0-600-0-900-crop.jpg?v=810ef07957"
   },
   {
@@ -2472,7 +2353,7 @@
     ],
     "runtime_mins": 114,
     "rating": 3.86,
-    "rating_count": 27061,
+    "rating_count": 27095,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/4/1/2/46412-a-tale-of-winter-0-600-0-900-crop.jpg?v=e82596f922"
   },
   {
@@ -2493,7 +2374,7 @@
     ],
     "runtime_mins": 123,
     "rating": 4.07,
-    "rating_count": 253990,
+    "rating_count": 254119,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/2/2/4/45224-thief-0-600-0-900-crop.jpg?v=775424c4c3"
   },
   {
@@ -2514,7 +2395,7 @@
     ],
     "runtime_mins": 159,
     "rating": 3.98,
-    "rating_count": 1722669,
+    "rating_count": 1724984,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/1/7/51717-eyes-wide-shut-0-600-0-900-crop.jpg?v=7010402aeb"
   },
   {
@@ -2535,7 +2416,7 @@
     ],
     "runtime_mins": 120,
     "rating": 3.9,
-    "rating_count": 328463,
+    "rating_count": 328574,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/u3/vf/g6/w1/2jbLGpf4gRcoluzgMQMDjZaQ47l-0-600-0-900-crop.jpg?v=50e3632861"
   },
   {
@@ -2554,7 +2435,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 98359,
+    "rating_count": 98420,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/1/5/9/1/41591-black-narcissus-0-600-0-900-crop.jpg?v=2d4ebdd2a1"
   },
   {
@@ -2574,7 +2455,7 @@
     ],
     "runtime_mins": 139,
     "rating": 3.83,
-    "rating_count": 308067,
+    "rating_count": 308201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/4/6/8/47468-the-tree-of-life-0-600-0-900-crop.jpg?v=1794f394ea"
   },
   {
@@ -2594,7 +2475,7 @@
     ],
     "runtime_mins": 133,
     "rating": 4.11,
-    "rating_count": 24022,
+    "rating_count": 24029,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/7/2/0/49720-the-train-0-600-0-900-crop.jpg?v=5690ddd3e5"
   },
   {
@@ -2613,7 +2494,7 @@
     ],
     "runtime_mins": 143,
     "rating": 4.52,
-    "rating_count": 222437,
+    "rating_count": 222599,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/5/9/5/49595-ikiru-0-600-0-900-crop.jpg?v=3b6666bd18"
   },
   {
@@ -2634,7 +2515,7 @@
     ],
     "runtime_mins": 123,
     "rating": 4.07,
-    "rating_count": 253990,
+    "rating_count": 254119,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/2/2/4/45224-thief-0-600-0-900-crop.jpg?v=775424c4c3"
   },
   {
@@ -2688,7 +2569,7 @@
     ],
     "runtime_mins": 156,
     "rating": 4.2,
-    "rating_count": 760266,
+    "rating_count": 760616,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/0/0/7/49007-boogie-nights-0-600-0-900-crop.jpg?v=57bef85dc6"
   },
   {
@@ -2707,7 +2588,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.81,
-    "rating_count": 90693,
+    "rating_count": 90747,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/1/9/5/45195-millennium-mambo-0-600-0-900-crop.jpg?v=0ef842bc87"
   },
   {
@@ -2728,7 +2609,7 @@
     ],
     "runtime_mins": 86,
     "rating": 4.19,
-    "rating_count": 2246938,
+    "rating_count": 2247983,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/7/5/6/47756-my-neighbor-totoro-0-600-0-900-crop.jpg?v=749abe71ad"
   },
   {
@@ -2750,7 +2631,7 @@
     ],
     "runtime_mins": 69,
     "rating": 3.81,
-    "rating_count": 166473,
+    "rating_count": 166535,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/8/44758-the-land-before-time-0-600-0-900-crop.jpg?v=9a583dc0d2"
   },
   {
@@ -2771,7 +2652,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.73,
-    "rating_count": 98006,
+    "rating_count": 98038,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/uw/aa/0f/am/ffh3KVjU2R8EcvtmpI1cWMlXNSd-0-600-0-900-crop.jpg?v=efe249c089"
   },
   {
@@ -2809,8 +2690,8 @@
       "tv-movie"
     ],
     "runtime_mins": 120,
-    "rating": 3.83,
-    "rating_count": 10638,
+    "rating": 3.84,
+    "rating_count": 10644,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/0/6/10506-saraband-0-600-0-900-crop.jpg?v=703eab8770"
   },
   {
@@ -2829,7 +2710,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.81,
-    "rating_count": 90693,
+    "rating_count": 90747,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/1/9/5/45195-millennium-mambo-0-600-0-900-crop.jpg?v=0ef842bc87"
   },
   {
@@ -2849,7 +2730,7 @@
     ],
     "runtime_mins": 114,
     "rating": 3.86,
-    "rating_count": 27061,
+    "rating_count": 27095,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/4/1/2/46412-a-tale-of-winter-0-600-0-900-crop.jpg?v=e82596f922"
   },
   {
@@ -2871,7 +2752,7 @@
     ],
     "runtime_mins": 108,
     "rating": 3.58,
-    "rating_count": 404518,
+    "rating_count": 404627,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/1/9/8/80198-under-the-skin-0-600-0-900-crop.jpg?v=732bdd03b9"
   },
   {
@@ -2890,7 +2771,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 98359,
+    "rating_count": 98420,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/1/5/9/1/41591-black-narcissus-0-600-0-900-crop.jpg?v=2d4ebdd2a1"
   },
   {
@@ -2911,7 +2792,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.76,
-    "rating_count": 521136,
+    "rating_count": 521325,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/3/6/8/7/3/436873-climax-0-600-0-900-crop.jpg?v=b3003b4908"
   },
   {
@@ -2949,7 +2830,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.27,
-    "rating_count": 177538,
+    "rating_count": 177626,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/0/25650-sorcerer-0-600-0-900-crop.jpg?v=8dd4d17006"
   },
   {
@@ -3010,7 +2891,7 @@
     ],
     "runtime_mins": 80,
     "rating": 3.91,
-    "rating_count": 12929,
+    "rating_count": 12935,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/7/5/2/4/27524-testament-of-orpheus-0-600-0-900-crop.jpg?v=afeb6d4ef4"
   },
   {
@@ -3029,7 +2910,7 @@
     ],
     "runtime_mins": 189,
     "rating": 4.23,
-    "rating_count": 680338,
+    "rating_count": 680833,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/2/8/51728-magnolia-0-600-0-900-crop.jpg?v=178b5e5c17"
   },
   {
@@ -3049,7 +2930,7 @@
     ],
     "runtime_mins": 139,
     "rating": 3.83,
-    "rating_count": 308067,
+    "rating_count": 308201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/4/6/8/47468-the-tree-of-life-0-600-0-900-crop.jpg?v=1794f394ea"
   },
   {
@@ -3086,7 +2967,7 @@
     ],
     "runtime_mins": 125,
     "rating": 4.32,
-    "rating_count": 79275,
+    "rating_count": 79339,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/6/4/9/48649-pather-panchali-0-600-0-900-crop.jpg?v=55ae5de64b"
   },
   {
@@ -3107,7 +2988,7 @@
     ],
     "runtime_mins": 115,
     "rating": 3.58,
-    "rating_count": 213114,
+    "rating_count": 213327,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/nx/m3/w5/qo/nZ4XAOXaNHgyVRmmnlxzkjgVr9u-0-600-0-900-crop.jpg?v=dbea2601c4"
   },
   {
@@ -3128,7 +3009,7 @@
     ],
     "runtime_mins": 123,
     "rating": 4.07,
-    "rating_count": 253990,
+    "rating_count": 254119,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/2/2/4/45224-thief-0-600-0-900-crop.jpg?v=775424c4c3"
   },
   {
@@ -3148,7 +3029,7 @@
     ],
     "runtime_mins": 202,
     "rating": 4.59,
-    "rating_count": 1619724,
+    "rating_count": 1620730,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/8/1/6/51816-the-godfather-part-ii-0-600-0-900-crop.jpg?v=6a49853f25"
   },
   {
@@ -3167,7 +3048,7 @@
     ],
     "runtime_mins": 80,
     "rating": 3.91,
-    "rating_count": 12929,
+    "rating_count": 12935,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/7/5/2/4/27524-testament-of-orpheus-0-600-0-900-crop.jpg?v=afeb6d4ef4"
   },
   {
@@ -3187,7 +3068,7 @@
     ],
     "runtime_mins": 98,
     "rating": 3.61,
-    "rating_count": 49526,
+    "rating_count": 49546,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/7x/ox/ux/z9/p2bjagPNjohe0SyRnCjnNxqnej4-0-600-0-900-crop.jpg?v=f5f5b71721"
   },
   {
@@ -3223,8 +3104,8 @@
       "tv-movie"
     ],
     "runtime_mins": 120,
-    "rating": 3.83,
-    "rating_count": 10638,
+    "rating": 3.84,
+    "rating_count": 10644,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/0/6/10506-saraband-0-600-0-900-crop.jpg?v=703eab8770"
   },
   {
@@ -3243,7 +3124,7 @@
     ],
     "runtime_mins": 143,
     "rating": 4.52,
-    "rating_count": 222437,
+    "rating_count": 222599,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/5/9/5/49595-ikiru-0-600-0-900-crop.jpg?v=3b6666bd18"
   },
   {
@@ -3263,7 +3144,7 @@
     ],
     "runtime_mins": 133,
     "rating": 4.11,
-    "rating_count": 24022,
+    "rating_count": 24029,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/7/2/0/49720-the-train-0-600-0-900-crop.jpg?v=5690ddd3e5"
   },
   {
@@ -3283,7 +3164,7 @@
     ],
     "runtime_mins": 128,
     "rating": 3.75,
-    "rating_count": 267090,
+    "rating_count": 267266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/6/2/50962-die-hard-with-a-vengeance-0-600-0-900-crop.jpg?v=d9f53f4d7c"
   },
   {
@@ -3321,7 +3202,7 @@
     ],
     "runtime_mins": 86,
     "rating": 4.19,
-    "rating_count": 2246938,
+    "rating_count": 2247983,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/7/5/6/47756-my-neighbor-totoro-0-600-0-900-crop.jpg?v=749abe71ad"
   },
   {
@@ -3340,7 +3221,7 @@
     ],
     "runtime_mins": 98,
     "rating": 4.14,
-    "rating_count": 20990,
+    "rating_count": 20999,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/9/1/7/30917-il-posto-0-600-0-900-crop.jpg?v=e8e0d7d717"
   },
   {
@@ -3376,7 +3257,7 @@
     ],
     "runtime_mins": 113,
     "rating": 3.8,
-    "rating_count": 7022,
+    "rating_count": 7025,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/8/5/2/0/4/285204-no-home-movie-0-600-0-900-crop.jpg?v=2b593dc709"
   },
   {
@@ -3397,7 +3278,7 @@
     ],
     "runtime_mins": 159,
     "rating": 3.98,
-    "rating_count": 1722669,
+    "rating_count": 1724984,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/1/7/51717-eyes-wide-shut-0-600-0-900-crop.jpg?v=7010402aeb"
   },
   {
@@ -3418,7 +3299,7 @@
     ],
     "runtime_mins": 133,
     "rating": 4.51,
-    "rating_count": 6105388,
+    "rating_count": 6108305,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/6/4/0/6/426406-parasite-0-600-0-900-crop.jpg?v=8f5653f710"
   },
   {
@@ -3456,7 +3337,7 @@
     ],
     "runtime_mins": 99,
     "rating": 3.81,
-    "rating_count": 48637,
+    "rating_count": 48700,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/4/1/1/42411-metropolitan-0-600-0-900-crop.jpg?v=cc125fb022"
   },
   {
@@ -3476,7 +3357,7 @@
     ],
     "runtime_mins": 162,
     "rating": 4.38,
-    "rating_count": 423404,
+    "rating_count": 423602,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/2/51062-stalker-0-600-0-900-crop.jpg?v=97d71ac60e"
   },
   {
@@ -3496,7 +3377,7 @@
     ],
     "runtime_mins": 156,
     "rating": 4.2,
-    "rating_count": 760266,
+    "rating_count": 760616,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/0/0/7/49007-boogie-nights-0-600-0-900-crop.jpg?v=57bef85dc6"
   },
   {
@@ -3517,7 +3398,7 @@
     ],
     "runtime_mins": 120,
     "rating": 3.9,
-    "rating_count": 328463,
+    "rating_count": 328574,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/u3/vf/g6/w1/2jbLGpf4gRcoluzgMQMDjZaQ47l-0-600-0-900-crop.jpg?v=50e3632861"
   },
   {
@@ -3538,7 +3419,7 @@
     ],
     "runtime_mins": 95,
     "rating": 4.14,
-    "rating_count": 111881,
+    "rating_count": 111930,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/2/0/1/51201-the-gold-rush-0-600-0-900-crop.jpg?v=02492191ed"
   },
   {
@@ -3557,7 +3438,7 @@
     ],
     "runtime_mins": 143,
     "rating": 4.52,
-    "rating_count": 222437,
+    "rating_count": 222599,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/5/9/5/49595-ikiru-0-600-0-900-crop.jpg?v=3b6666bd18"
   },
   {
@@ -3578,7 +3459,7 @@
     ],
     "runtime_mins": 133,
     "rating": 4.51,
-    "rating_count": 6105388,
+    "rating_count": 6108305,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/6/4/0/6/426406-parasite-0-600-0-900-crop.jpg?v=8f5653f710"
   },
   {
@@ -3599,7 +3480,7 @@
     ],
     "runtime_mins": 115,
     "rating": 3.58,
-    "rating_count": 213114,
+    "rating_count": 213327,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/nx/m3/w5/qo/nZ4XAOXaNHgyVRmmnlxzkjgVr9u-0-600-0-900-crop.jpg?v=dbea2601c4"
   },
   {
@@ -3620,7 +3501,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.73,
-    "rating_count": 98006,
+    "rating_count": 98038,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/uw/aa/0f/am/ffh3KVjU2R8EcvtmpI1cWMlXNSd-0-600-0-900-crop.jpg?v=efe249c089"
   },
   {
@@ -3659,7 +3540,7 @@
     ],
     "runtime_mins": 108,
     "rating": 3.58,
-    "rating_count": 404518,
+    "rating_count": 404627,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/1/9/8/80198-under-the-skin-0-600-0-900-crop.jpg?v=732bdd03b9"
   },
   {
@@ -3695,7 +3576,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.81,
-    "rating_count": 90693,
+    "rating_count": 90747,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/1/9/5/45195-millennium-mambo-0-600-0-900-crop.jpg?v=0ef842bc87"
   },
   {
@@ -3714,7 +3595,7 @@
     ],
     "runtime_mins": 98,
     "rating": 4.14,
-    "rating_count": 20990,
+    "rating_count": 20999,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/9/1/7/30917-il-posto-0-600-0-900-crop.jpg?v=e8e0d7d717"
   },
   {
@@ -3735,7 +3616,7 @@
     ],
     "runtime_mins": 86,
     "rating": 4.19,
-    "rating_count": 2246938,
+    "rating_count": 2247983,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/7/5/6/47756-my-neighbor-totoro-0-600-0-900-crop.jpg?v=749abe71ad"
   },
   {
@@ -3755,7 +3636,7 @@
     ],
     "runtime_mins": 139,
     "rating": 3.83,
-    "rating_count": 308067,
+    "rating_count": 308201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/4/6/8/47468-the-tree-of-life-0-600-0-900-crop.jpg?v=1794f394ea"
   },
   {
@@ -3775,7 +3656,7 @@
     ],
     "runtime_mins": 133,
     "rating": 4.11,
-    "rating_count": 24022,
+    "rating_count": 24029,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/7/2/0/49720-the-train-0-600-0-900-crop.jpg?v=5690ddd3e5"
   },
   {
@@ -3796,7 +3677,7 @@
     ],
     "runtime_mins": 86,
     "rating": 3.87,
-    "rating_count": 11789,
+    "rating_count": 11795,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/1/9/2/51192-tabu-0-600-0-900-crop.jpg?v=b83ea74b98"
   },
   {
@@ -3834,7 +3715,7 @@
     ],
     "runtime_mins": 91,
     "rating": 3.82,
-    "rating_count": 117969,
+    "rating_count": 118004,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/ju/cb/fl/5q/z77jBn1j78W8px9lEjBlG5JibpM-0-600-0-900-crop.jpg?v=1ec4fa9596"
   },
   {
@@ -3853,7 +3734,7 @@
     ],
     "runtime_mins": 189,
     "rating": 4.23,
-    "rating_count": 680338,
+    "rating_count": 680833,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/2/8/51728-magnolia-0-600-0-900-crop.jpg?v=178b5e5c17"
   },
   {
@@ -3873,7 +3754,7 @@
     ],
     "runtime_mins": 125,
     "rating": 4.02,
-    "rating_count": 35044,
+    "rating_count": 35065,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/9/3/1/2/29312-imitation-of-life-0-600-0-900-crop.jpg?v=3ca7c6cf64"
   },
   {
@@ -3894,7 +3775,7 @@
     ],
     "runtime_mins": 123,
     "rating": 4.07,
-    "rating_count": 253990,
+    "rating_count": 254119,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/2/2/4/45224-thief-0-600-0-900-crop.jpg?v=775424c4c3"
   },
   {
@@ -3915,7 +3796,7 @@
     ],
     "runtime_mins": 159,
     "rating": 3.98,
-    "rating_count": 1722669,
+    "rating_count": 1724984,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/1/7/51717-eyes-wide-shut-0-600-0-900-crop.jpg?v=7010402aeb"
   },
   {
@@ -3937,7 +3818,7 @@
     ],
     "runtime_mins": 69,
     "rating": 3.81,
-    "rating_count": 166473,
+    "rating_count": 166535,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/8/44758-the-land-before-time-0-600-0-900-crop.jpg?v=9a583dc0d2"
   },
   {
@@ -3957,7 +3838,7 @@
     ],
     "runtime_mins": 202,
     "rating": 4.59,
-    "rating_count": 1619724,
+    "rating_count": 1620730,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/8/1/6/51816-the-godfather-part-ii-0-600-0-900-crop.jpg?v=6a49853f25"
   },
   {
@@ -3976,7 +3857,7 @@
     ],
     "runtime_mins": 113,
     "rating": 3.8,
-    "rating_count": 7022,
+    "rating_count": 7025,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/8/5/2/0/4/285204-no-home-movie-0-600-0-900-crop.jpg?v=2b593dc709"
   },
   {
@@ -3996,7 +3877,7 @@
     ],
     "runtime_mins": 156,
     "rating": 4.2,
-    "rating_count": 760266,
+    "rating_count": 760616,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/0/0/7/49007-boogie-nights-0-600-0-900-crop.jpg?v=57bef85dc6"
   },
   {
@@ -4016,7 +3897,7 @@
     ],
     "runtime_mins": 162,
     "rating": 4.38,
-    "rating_count": 423404,
+    "rating_count": 423602,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/0/6/2/51062-stalker-0-600-0-900-crop.jpg?v=97d71ac60e"
   },
   {
@@ -4037,7 +3918,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.76,
-    "rating_count": 521136,
+    "rating_count": 521325,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/3/6/8/7/3/436873-climax-0-600-0-900-crop.jpg?v=b3003b4908"
   },
   {
@@ -4058,7 +3939,7 @@
     ],
     "runtime_mins": 91,
     "rating": 3.82,
-    "rating_count": 117969,
+    "rating_count": 118004,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/ju/cb/fl/5q/z77jBn1j78W8px9lEjBlG5JibpM-0-600-0-900-crop.jpg?v=1ec4fa9596"
   },
   {
@@ -4095,7 +3976,7 @@
     ],
     "runtime_mins": 128,
     "rating": 3.75,
-    "rating_count": 267090,
+    "rating_count": 267266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/6/2/50962-die-hard-with-a-vengeance-0-600-0-900-crop.jpg?v=d9f53f4d7c"
   },
   {
@@ -4116,7 +3997,7 @@
     ],
     "runtime_mins": 118,
     "rating": 4.09,
-    "rating_count": 1615945,
+    "rating_count": 1617040,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/85/io/38/dz/vfzE3pjE5G7G7kcZWrA3fnbZo7V-0-600-0-900-crop.jpg?v=0d5de70f0d"
   },
   {
@@ -4135,7 +4016,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.81,
-    "rating_count": 90693,
+    "rating_count": 90747,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/1/9/5/45195-millennium-mambo-0-600-0-900-crop.jpg?v=0ef842bc87"
   },
   {
@@ -4156,7 +4037,7 @@
     ],
     "runtime_mins": 120,
     "rating": 3.9,
-    "rating_count": 328463,
+    "rating_count": 328574,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/u3/vf/g6/w1/2jbLGpf4gRcoluzgMQMDjZaQ47l-0-600-0-900-crop.jpg?v=50e3632861"
   },
   {
@@ -4193,7 +4074,7 @@
     ],
     "runtime_mins": 114,
     "rating": 3.86,
-    "rating_count": 27061,
+    "rating_count": 27095,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/4/1/2/46412-a-tale-of-winter-0-600-0-900-crop.jpg?v=e82596f922"
   },
   {
@@ -4214,7 +4095,7 @@
     ],
     "runtime_mins": 86,
     "rating": 3.87,
-    "rating_count": 11789,
+    "rating_count": 11795,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/1/9/2/51192-tabu-0-600-0-900-crop.jpg?v=b83ea74b98"
   },
   {
@@ -4233,7 +4114,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 98359,
+    "rating_count": 98420,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/1/5/9/1/41591-black-narcissus-0-600-0-900-crop.jpg?v=2d4ebdd2a1"
   },
   {
@@ -4271,7 +4152,7 @@
     ],
     "runtime_mins": 188,
     "rating": 4.4,
-    "rating_count": 82012,
+    "rating_count": 82098,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/8/5/3/6/48536-fanny-alexander-0-600-0-900-crop.jpg?v=7a54d11e04"
   },
   {
@@ -4292,7 +4173,7 @@
     ],
     "runtime_mins": 159,
     "rating": 3.98,
-    "rating_count": 1722669,
+    "rating_count": 1724984,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/1/7/51717-eyes-wide-shut-0-600-0-900-crop.jpg?v=7010402aeb"
   },
   {
@@ -4313,7 +4194,7 @@
     ],
     "runtime_mins": 123,
     "rating": 4.07,
-    "rating_count": 253990,
+    "rating_count": 254119,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/2/2/4/45224-thief-0-600-0-900-crop.jpg?v=775424c4c3"
   },
   {
@@ -4334,7 +4215,7 @@
     ],
     "runtime_mins": 118,
     "rating": 4.09,
-    "rating_count": 1615945,
+    "rating_count": 1617040,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/85/io/38/dz/vfzE3pjE5G7G7kcZWrA3fnbZo7V-0-600-0-900-crop.jpg?v=0d5de70f0d"
   },
   {
@@ -4353,7 +4234,7 @@
     ],
     "runtime_mins": 121,
     "rating": 3.84,
-    "rating_count": 8108,
+    "rating_count": 8146,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/2/1/0/8/0/921080-queen-at-sea-0-600-0-900-crop.jpg?v=0cd1782b5a"
   },
   {
@@ -4371,8 +4252,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -4448,19 +4329,23 @@
   {
     "date": "2026-12-12",
     "theater": "ROXY CINEMA NEW YORK",
-    "title": "The Cat in the Hat - 35MM",
+    "title": "The Cat in the Hat",
     "director": "N/A",
     "year": "2003",
     "link": "https://ticketing.uswest.veezi.com/purchase/8061?siteToken=tt17e5ajy3v48kh5b2kremvnz4",
     "showtimes": [
       "4:15PM"
     ],
-    "letterboxd_url": null,
-    "genres": [],
-    "runtime_mins": null,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": null
+    "letterboxd_url": "https://letterboxd.com/film/the-cat-in-the-hat/",
+    "genres": [
+      "animation",
+      "family",
+      "tv-movie"
+    ],
+    "runtime_mins": 24,
+    "rating": 3.32,
+    "rating_count": 4917,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/1/5/7/1/21571-the-cat-in-the-hat-0-600-0-900-crop.jpg?v=85018790a6"
   },
   {
     "date": "2026-12-12",
@@ -4479,7 +4364,7 @@
     ],
     "runtime_mins": 106,
     "rating": 1.43,
-    "rating_count": 196126,
+    "rating_count": 196256,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/0/5/0/6/8/605068-return-to-silent-hill-0-600-0-900-crop.jpg?v=157d4db589"
   },
   {
@@ -4500,7 +4385,7 @@
     ],
     "runtime_mins": 237,
     "rating": 4.39,
-    "rating_count": 103475,
+    "rating_count": 103556,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/3/6/8/6/33686-love-exposure-0-600-0-900-crop.jpg?v=c3299bb506"
   },
   {
@@ -4607,7 +4492,7 @@
     ],
     "runtime_mins": 121,
     "rating": 3.84,
-    "rating_count": 8108,
+    "rating_count": 8146,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/2/1/0/8/0/921080-queen-at-sea-0-600-0-900-crop.jpg?v=0cd1782b5a"
   },
   {
@@ -4644,7 +4529,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -4769,19 +4654,23 @@
   {
     "date": "2026-12-19",
     "theater": "ROXY CINEMA NEW YORK",
-    "title": "The Cat in the Hat - 35MM",
+    "title": "The Cat in the Hat",
     "director": "N/A",
     "year": "2003",
     "link": "https://ticketing.uswest.veezi.com/purchase/8033?siteToken=tt17e5ajy3v48kh5b2kremvnz4",
     "showtimes": [
       "5:30PM"
     ],
-    "letterboxd_url": null,
-    "genres": [],
-    "runtime_mins": null,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": null
+    "letterboxd_url": "https://letterboxd.com/film/the-cat-in-the-hat/",
+    "genres": [
+      "animation",
+      "family",
+      "tv-movie"
+    ],
+    "runtime_mins": 24,
+    "rating": 3.32,
+    "rating_count": 4917,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/1/5/7/1/21571-the-cat-in-the-hat-0-600-0-900-crop.jpg?v=85018790a6"
   },
   {
     "date": "2026-12-19",
@@ -4799,7 +4688,7 @@
     ],
     "runtime_mins": 70,
     "rating": 3.67,
-    "rating_count": 502,
+    "rating_count": 504,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/9/1/4/2/1/1491421-crocodile-dose-0-600-0-900-crop.jpg?v=5fb76f0efa"
   },
   {
@@ -4904,7 +4793,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -4925,7 +4814,7 @@
     ],
     "runtime_mins": 160,
     "rating": 4.37,
-    "rating_count": 621786,
+    "rating_count": 622169,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/bn/hr/ki/ay/eP2pJudgGzUlo2kZuh0tF1MInsb-0-600-0-900-crop.jpg?v=907dc282ae"
   },
   {
@@ -4997,7 +4886,7 @@
     ],
     "runtime_mins": 160,
     "rating": 4.37,
-    "rating_count": 621786,
+    "rating_count": 622169,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/bn/hr/ki/ay/eP2pJudgGzUlo2kZuh0tF1MInsb-0-600-0-900-crop.jpg?v=907dc282ae"
   },
   {
@@ -5102,7 +4991,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -5139,256 +5028,8 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "The Devils",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591805~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "8:50 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/the-devils/",
-    "genres": [
-      "drama",
-      "history",
-      "horror"
-    ],
-    "runtime_mins": 112,
-    "rating": 4.28,
-    "rating_count": 239693,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "A Fox Under a Pink Moon",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591790~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "11:40 AM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/a-fox-under-a-pink-moon/",
-    "genres": [
-      "documentary"
-    ],
-    "runtime_mins": 76,
-    "rating": 4.1,
-    "rating_count": 1902,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/5/5/9/6/855596-a-fox-under-a-pink-moon-0-600-0-900-crop.jpg?v=a515871c16"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "The History of Concrete",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591797~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "1:45 PM",
-      "9:20 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/the-history-of-concrete/",
-    "genres": [
-      "comedy",
-      "documentary"
-    ],
-    "runtime_mins": 101,
-    "rating": 3.87,
-    "rating_count": 77816,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "The Host",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591796~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "4:15 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/the-host/",
-    "genres": [
-      "drama",
-      "horror",
-      "science-fiction"
-    ],
-    "runtime_mins": 120,
-    "rating": 3.76,
-    "rating_count": 351627,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/1/2/5/51125-the-host-0-600-0-900-crop.jpg?v=98f2d8c268"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "It's a Wonderful Life",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591789~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "10:35 AM",
-      "1:20 PM",
-      "4:10 PM",
-      "7:00 PM",
-      "9:45 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/its-a-wonderful-life/",
-    "genres": [
-      "drama",
-      "family",
-      "fantasy"
-    ],
-    "runtime_mins": 130,
-    "rating": 4.45,
-    "rating_count": 824609,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "Josephine",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591799~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "4:20 PM",
-      "9:05 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/josephine/",
-    "genres": [
-      "comedy",
-      "romance"
-    ],
-    "runtime_mins": 88,
-    "rating": 2.95,
-    "rating_count": 3085,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "Let's Keep This Conversation to a Minimum",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=588806~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "10:45 AM",
-      "5:45 PM"
-    ],
-    "letterboxd_url": null,
-    "genres": [],
-    "runtime_mins": null,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": null
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "Mouse (Open Captioning)",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592085~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "4:05 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/mouse/",
-    "genres": [
-      "comedy",
-      "documentary"
-    ],
-    "runtime_mins": 38,
-    "rating": 3.73,
-    "rating_count": 739,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/3/9/0/7/103907-mouse-0-600-0-900-crop.jpg?v=c1fd19aa1e"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "Naza",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591795~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "2:25 PM",
-      "7:05 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/naza/",
-    "genres": [
-      "documentary"
-    ],
-    "runtime_mins": 77,
-    "rating": 4.55,
-    "rating_count": 74525,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "Nuisance Bear",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591793~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "11:30 AM",
-      "1:20 PM",
-      "6:30 PM",
-      "9:35 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/nuisance-bear/",
-    "genres": [
-      "documentary"
-    ],
-    "runtime_mins": 15,
-    "rating": 3.47,
-    "rating_count": 1081,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/7/9/1/1/6/779116-nuisance-bear-0-600-0-900-crop.jpg?v=4aacfe8cd8"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "Possible Love",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591791~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "11:15 AM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/possible-love/",
-    "genres": [
-      "drama"
-    ],
-    "runtime_mins": 167,
-    "rating": 4.12,
-    "rating_count": 71163,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "IFC CENTER",
-    "title": "Union Town",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592069~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-    "showtimes": [
-      "11:10 AM",
-      "1:35 PM",
-      "6:40 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/union-town/",
-    "genres": [
-      "documentary"
-    ],
-    "runtime_mins": 106,
-    "rating": 3.57,
-    "rating_count": 781,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/6/3/4/1602634-union-town-0-600-0-900-crop.jpg?v=c256d671a5"
   },
   {
     "date": "2026-12-10",
@@ -5409,7 +5050,7 @@
     ],
     "runtime_mins": 112,
     "rating": 4.28,
-    "rating_count": 239693,
+    "rating_count": 240266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
   },
   {
@@ -5428,7 +5069,7 @@
     ],
     "runtime_mins": 76,
     "rating": 4.1,
-    "rating_count": 1902,
+    "rating_count": 1911,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/5/5/9/6/855596-a-fox-under-a-pink-moon-0-600-0-900-crop.jpg?v=a515871c16"
   },
   {
@@ -5450,7 +5091,7 @@
     ],
     "runtime_mins": 101,
     "rating": 3.87,
-    "rating_count": 77816,
+    "rating_count": 78244,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
   },
   {
@@ -5471,7 +5112,7 @@
     ],
     "runtime_mins": 120,
     "rating": 3.76,
-    "rating_count": 351627,
+    "rating_count": 351751,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/1/2/5/51125-the-host-0-600-0-900-crop.jpg?v=98f2d8c268"
   },
   {
@@ -5496,7 +5137,7 @@
     ],
     "runtime_mins": 130,
     "rating": 4.45,
-    "rating_count": 824609,
+    "rating_count": 825852,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
   },
   {
@@ -5507,7 +5148,8 @@
     "year": "N/A",
     "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591863~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "4:20 PM"
+      "4:20 PM",
+      "9:25 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/josephine/",
     "genres": [
@@ -5516,7 +5158,7 @@
     ],
     "runtime_mins": 88,
     "rating": 2.95,
-    "rating_count": 3085,
+    "rating_count": 3088,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
   },
   {
@@ -5573,7 +5215,7 @@
     ],
     "runtime_mins": 77,
     "rating": 4.55,
-    "rating_count": 74525,
+    "rating_count": 77030,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
   },
   {
@@ -5614,7 +5256,7 @@
     ],
     "runtime_mins": 167,
     "rating": 4.12,
-    "rating_count": 71163,
+    "rating_count": 72611,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
   },
   {
@@ -5635,7 +5277,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.57,
-    "rating_count": 781,
+    "rating_count": 787,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/6/3/4/1602634-union-town-0-600-0-900-crop.jpg?v=c256d671a5"
   },
   {
@@ -5655,8 +5297,8 @@
       "mystery"
     ],
     "runtime_mins": 98,
-    "rating": 3.83,
-    "rating_count": 240842,
+    "rating": 3.82,
+    "rating_count": 241384,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/1/3/0/5/41305-black-christmas-0-600-0-900-crop.jpg?v=d92adfabac"
   },
   {
@@ -5678,7 +5320,7 @@
     ],
     "runtime_mins": 112,
     "rating": 4.28,
-    "rating_count": 239693,
+    "rating_count": 240266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
   },
   {
@@ -5700,7 +5342,7 @@
     ],
     "runtime_mins": 101,
     "rating": 3.87,
-    "rating_count": 77816,
+    "rating_count": 78244,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
   },
   {
@@ -5719,7 +5361,7 @@
     ],
     "runtime_mins": 115,
     "rating": 4.11,
-    "rating_count": 176393,
+    "rating_count": 176479,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/8/0/5/47805-the-holy-mountain-0-600-0-900-crop.jpg?v=d7002e900e"
   },
   {
@@ -5728,9 +5370,8 @@
     "title": "It's a Wonderful Life",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592540~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589456~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "10:35 AM",
       "1:15 PM",
       "4:00 PM",
       "6:45 PM"
@@ -5743,7 +5384,7 @@
     ],
     "runtime_mins": 130,
     "rating": 4.45,
-    "rating_count": 824609,
+    "rating_count": 825852,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
   },
   {
@@ -5764,7 +5405,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -5784,8 +5425,31 @@
     ],
     "runtime_mins": 88,
     "rating": 2.95,
-    "rating_count": 3085,
+    "rating_count": 3088,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
+  },
+  {
+    "date": "2026-12-11",
+    "theater": "IFC CENTER",
+    "title": "The Muppet Christmas Carol",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593248~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "1:05 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/the-muppet-christmas-carol/",
+    "genres": [
+      "comedy",
+      "drama",
+      "family",
+      "fantasy",
+      "music"
+    ],
+    "runtime_mins": 86,
+    "rating": 4.06,
+    "rating_count": 420207,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
     "date": "2026-12-11",
@@ -5803,7 +5467,7 @@
     ],
     "runtime_mins": 77,
     "rating": 4.55,
-    "rating_count": 74525,
+    "rating_count": 77030,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
   },
   {
@@ -5843,7 +5507,7 @@
     ],
     "runtime_mins": 167,
     "rating": 4.12,
-    "rating_count": 71163,
+    "rating_count": 72611,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
   },
   {
@@ -5887,7 +5551,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.27,
-    "rating_count": 177538,
+    "rating_count": 177626,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/0/25650-sorcerer-0-600-0-900-crop.jpg?v=8dd4d17006"
   },
   {
@@ -5906,7 +5570,7 @@
     ],
     "runtime_mins": 98,
     "rating": 3.11,
-    "rating_count": 207483,
+    "rating_count": 207589,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/2/2/2/47222-the-texas-chainsaw-massacre-0-600-0-900-crop.jpg?v=1c3a6203e1"
   },
   {
@@ -5927,7 +5591,7 @@
     ],
     "runtime_mins": 92,
     "rating": 4.26,
-    "rating_count": 288505,
+    "rating_count": 288976,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/zl/no/np/nn/aY1q9dTGC8u8TUsAgnpJHsdAdJZ-0-600-0-900-crop.jpg?v=6bf4242f8d"
   },
   {
@@ -5948,7 +5612,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.57,
-    "rating_count": 781,
+    "rating_count": 787,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/6/3/4/1602634-union-town-0-600-0-900-crop.jpg?v=c256d671a5"
   },
   {
@@ -5968,8 +5632,8 @@
       "mystery"
     ],
     "runtime_mins": 98,
-    "rating": 3.83,
-    "rating_count": 240842,
+    "rating": 3.82,
+    "rating_count": 241384,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/1/3/0/5/41305-black-christmas-0-600-0-900-crop.jpg?v=d92adfabac"
   },
   {
@@ -5991,7 +5655,7 @@
     ],
     "runtime_mins": 112,
     "rating": 4.28,
-    "rating_count": 239693,
+    "rating_count": 240266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
   },
   {
@@ -6013,7 +5677,7 @@
     ],
     "runtime_mins": 101,
     "rating": 3.87,
-    "rating_count": 77816,
+    "rating_count": 78244,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
   },
   {
@@ -6032,7 +5696,7 @@
     ],
     "runtime_mins": 115,
     "rating": 4.11,
-    "rating_count": 176393,
+    "rating_count": 176479,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/8/0/5/47805-the-holy-mountain-0-600-0-900-crop.jpg?v=d7002e900e"
   },
   {
@@ -6056,7 +5720,7 @@
     ],
     "runtime_mins": 130,
     "rating": 4.45,
-    "rating_count": 824609,
+    "rating_count": 825852,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
   },
   {
@@ -6076,7 +5740,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6095,7 +5759,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6115,8 +5779,31 @@
     ],
     "runtime_mins": 88,
     "rating": 2.95,
-    "rating_count": 3085,
+    "rating_count": 3088,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
+  },
+  {
+    "date": "2026-12-12",
+    "theater": "IFC CENTER",
+    "title": "The Muppet Christmas Carol",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593249~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "1:05 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/the-muppet-christmas-carol/",
+    "genres": [
+      "comedy",
+      "drama",
+      "family",
+      "fantasy",
+      "music"
+    ],
+    "runtime_mins": 86,
+    "rating": 4.06,
+    "rating_count": 420207,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
     "date": "2026-12-12",
@@ -6124,9 +5811,8 @@
     "title": "Naza",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592570~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592574~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "12:55 PM",
       "5:35 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/naza/",
@@ -6135,7 +5821,7 @@
     ],
     "runtime_mins": 77,
     "rating": 4.55,
-    "rating_count": 74525,
+    "rating_count": 77030,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
   },
   {
@@ -6175,7 +5861,7 @@
     ],
     "runtime_mins": 167,
     "rating": 4.12,
-    "rating_count": 71163,
+    "rating_count": 72611,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
   },
   {
@@ -6219,7 +5905,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.27,
-    "rating_count": 177538,
+    "rating_count": 177626,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/0/25650-sorcerer-0-600-0-900-crop.jpg?v=8dd4d17006"
   },
   {
@@ -6238,7 +5924,7 @@
     ],
     "runtime_mins": 98,
     "rating": 3.11,
-    "rating_count": 207483,
+    "rating_count": 207589,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/2/2/2/47222-the-texas-chainsaw-massacre-0-600-0-900-crop.jpg?v=1c3a6203e1"
   },
   {
@@ -6259,7 +5945,7 @@
     ],
     "runtime_mins": 92,
     "rating": 4.26,
-    "rating_count": 288505,
+    "rating_count": 288976,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/zl/no/np/nn/aY1q9dTGC8u8TUsAgnpJHsdAdJZ-0-600-0-900-crop.jpg?v=6bf4242f8d"
   },
   {
@@ -6280,7 +5966,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.57,
-    "rating_count": 781,
+    "rating_count": 787,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/6/3/4/1602634-union-town-0-600-0-900-crop.jpg?v=c256d671a5"
   },
   {
@@ -6302,7 +5988,7 @@
     ],
     "runtime_mins": 112,
     "rating": 4.28,
-    "rating_count": 239693,
+    "rating_count": 240266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
   },
   {
@@ -6324,7 +6010,7 @@
     ],
     "runtime_mins": 101,
     "rating": 3.87,
-    "rating_count": 77816,
+    "rating_count": 78244,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
   },
   {
@@ -6348,7 +6034,7 @@
     ],
     "runtime_mins": 130,
     "rating": 4.45,
-    "rating_count": 824609,
+    "rating_count": 825852,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
   },
   {
@@ -6368,7 +6054,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6387,7 +6073,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6407,8 +6093,31 @@
     ],
     "runtime_mins": 88,
     "rating": 2.95,
-    "rating_count": 3085,
+    "rating_count": 3088,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
+  },
+  {
+    "date": "2026-12-13",
+    "theater": "IFC CENTER",
+    "title": "The Muppet Christmas Carol",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593250~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "7:35 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/the-muppet-christmas-carol/",
+    "genres": [
+      "comedy",
+      "drama",
+      "family",
+      "fantasy",
+      "music"
+    ],
+    "runtime_mins": 86,
+    "rating": 4.06,
+    "rating_count": 420207,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
     "date": "2026-12-13",
@@ -6427,7 +6136,7 @@
     ],
     "runtime_mins": 77,
     "rating": 4.55,
-    "rating_count": 74525,
+    "rating_count": 77030,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
   },
   {
@@ -6439,7 +6148,6 @@
     "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592597~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
       "2:50 PM",
-      "7:35 PM",
       "9:40 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/nuisance-bear/",
@@ -6467,7 +6175,7 @@
     ],
     "runtime_mins": 167,
     "rating": 4.12,
-    "rating_count": 71163,
+    "rating_count": 72611,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
   },
   {
@@ -6476,13 +6184,31 @@
     "title": "Rose",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592590~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591295~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "11:00 AM",
       "2:30 PM",
       "4:50 PM",
-      "7:15 PM",
-      "9:35 PM"
+      "7:15 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/rose/",
+    "genres": [
+      "drama"
+    ],
+    "runtime_mins": 93,
+    "rating": null,
+    "rating_count": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/13799-rose-0-600-0-900-crop.jpg?v=654bc93658"
+  },
+  {
+    "date": "2026-12-13",
+    "theater": "IFC CENTER",
+    "title": "Rose (Open Captioning)",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593180~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "11:30 AM",
+      "9:25 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/rose/",
     "genres": [
@@ -6502,7 +6228,7 @@
     "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592591~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
       "10:45 AM",
-      "1:00 PM",
+      "1:20 PM",
       "6:05 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/union-town/",
@@ -6511,7 +6237,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.57,
-    "rating_count": 781,
+    "rating_count": 787,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/6/3/4/1602634-union-town-0-600-0-900-crop.jpg?v=c256d671a5"
   },
   {
@@ -6533,7 +6259,7 @@
     ],
     "runtime_mins": 112,
     "rating": 4.28,
-    "rating_count": 239693,
+    "rating_count": 240266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
   },
   {
@@ -6545,7 +6271,6 @@
     "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592617~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
       "3:10 PM",
-      "8:35 PM",
       "9:45 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/the-history-of-concrete/",
@@ -6555,7 +6280,7 @@
     ],
     "runtime_mins": 101,
     "rating": 3.87,
-    "rating_count": 77816,
+    "rating_count": 78244,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
   },
   {
@@ -6579,7 +6304,7 @@
     ],
     "runtime_mins": 130,
     "rating": 4.45,
-    "rating_count": 824609,
+    "rating_count": 825852,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
   },
   {
@@ -6599,7 +6324,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6618,7 +6343,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6638,8 +6363,31 @@
     ],
     "runtime_mins": 88,
     "rating": 2.95,
-    "rating_count": 3085,
+    "rating_count": 3088,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
+  },
+  {
+    "date": "2026-12-14",
+    "theater": "IFC CENTER",
+    "title": "The Muppet Christmas Carol",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593251~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "8:35 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/the-muppet-christmas-carol/",
+    "genres": [
+      "comedy",
+      "drama",
+      "family",
+      "fantasy",
+      "music"
+    ],
+    "runtime_mins": 86,
+    "rating": 4.06,
+    "rating_count": 420207,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
     "date": "2026-12-14",
@@ -6647,9 +6395,8 @@
     "title": "Naza",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592612~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592620~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "12:50 PM",
       "5:35 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/naza/",
@@ -6658,7 +6405,7 @@
     ],
     "runtime_mins": 77,
     "rating": 4.55,
-    "rating_count": 74525,
+    "rating_count": 77030,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
   },
   {
@@ -6669,7 +6416,7 @@
     "year": "N/A",
     "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592615~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "2:30 PM",
+      "2:25 PM",
       "9:30 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/nuisance-bear/",
@@ -6697,7 +6444,7 @@
     ],
     "runtime_mins": 167,
     "rating": 4.12,
-    "rating_count": 71163,
+    "rating_count": 72611,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
   },
   {
@@ -6741,7 +6488,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.57,
-    "rating_count": 781,
+    "rating_count": 787,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/6/3/4/1602634-union-town-0-600-0-900-crop.jpg?v=c256d671a5"
   },
   {
@@ -6763,7 +6510,7 @@
     ],
     "runtime_mins": 112,
     "rating": 4.28,
-    "rating_count": 239693,
+    "rating_count": 240266,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
   },
   {
@@ -6775,8 +6522,7 @@
     "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592633~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
       "3:10 PM",
-      "8:35 PM",
-      "9:55 PM"
+      "8:35 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/the-history-of-concrete/",
     "genres": [
@@ -6785,7 +6531,7 @@
     ],
     "runtime_mins": 101,
     "rating": 3.87,
-    "rating_count": 77816,
+    "rating_count": 78244,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
   },
   {
@@ -6808,7 +6554,7 @@
     ],
     "runtime_mins": 130,
     "rating": 4.45,
-    "rating_count": 824609,
+    "rating_count": 825852,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
   },
   {
@@ -6828,7 +6574,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6847,7 +6593,7 @@
     ],
     "runtime_mins": 95,
     "rating": 3.62,
-    "rating_count": 203,
+    "rating_count": 204,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
@@ -6867,27 +6613,31 @@
     ],
     "runtime_mins": 88,
     "rating": 2.95,
-    "rating_count": 3085,
+    "rating_count": 3088,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
   },
   {
     "date": "2026-12-15",
     "theater": "IFC CENTER",
-    "title": "Naza",
+    "title": "The Muppet Christmas Carol",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592632~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593252~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "12:55 PM"
+      "9:55 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/naza/",
+    "letterboxd_url": "https://letterboxd.com/film/the-muppet-christmas-carol/",
     "genres": [
-      "documentary"
+      "comedy",
+      "drama",
+      "family",
+      "fantasy",
+      "music"
     ],
-    "runtime_mins": 77,
-    "rating": 4.55,
-    "rating_count": 74525,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
+    "runtime_mins": 86,
+    "rating": 4.06,
+    "rating_count": 420207,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
     "date": "2026-12-15",
@@ -6925,7 +6675,7 @@
     ],
     "runtime_mins": 167,
     "rating": 4.12,
-    "rating_count": 71163,
+    "rating_count": 72611,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
   },
   {
@@ -6934,13 +6684,31 @@
     "title": "Rose",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592628~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591312~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "11:00 AM",
       "2:30 PM",
       "4:50 PM",
       "7:15 PM",
       "9:35 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/rose/",
+    "genres": [
+      "drama"
+    ],
+    "runtime_mins": 93,
+    "rating": null,
+    "rating_count": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/13799-rose-0-600-0-900-crop.jpg?v=654bc93658"
+  },
+  {
+    "date": "2026-12-15",
+    "theater": "IFC CENTER",
+    "title": "Rose (Open Captioning)",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593182~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "11:00 AM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/rose/",
     "genres": [
@@ -6969,206 +6737,260 @@
     ],
     "runtime_mins": 106,
     "rating": 3.57,
-    "rating_count": 781,
+    "rating_count": 787,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/0/2/6/3/4/1602634-union-town-0-600-0-900-crop.jpg?v=c256d671a5"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "THE FRIEND'S HOUSE IS HERE",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "The Devils",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/the-friends-house-is-here",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592651~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "1:00 PM",
-      "3:15 PM",
-      "5:30 PM"
+      "3:25 PM",
+      "9:50 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/the-friends-house-is-here/",
-    "genres": [
-      "drama"
-    ],
-    "runtime_mins": 97,
-    "rating": 3.64,
-    "rating_count": 1131,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/3/9/1464939-the-friends-house-is-here-0-600-0-900-crop.jpg?v=7568d7e089"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "ALL OF A SUDDEN",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://filmforum.org/film/all-of-a-sudden",
-    "showtimes": [
-      "12:15 PM",
-      "2:30 PM",
-      "6:30 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/all-of-a-sudden/",
+    "letterboxd_url": "https://letterboxd.com/film/the-devils/",
     "genres": [
       "drama",
-      "thriller"
+      "history",
+      "horror"
     ],
     "runtime_mins": 112,
-    "rating": 3.28,
-    "rating_count": 1112,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/1/5/1/5/6/315156-all-of-a-sudden-0-600-0-900-crop.jpg?v=c77986b5a5"
+    "rating": 4.28,
+    "rating_count": 240266,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-600-0-900-crop.jpg?v=368cfcdfad"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "FATHERLAND",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "The History of Concrete",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/fatherland",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592647~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "4:10 PM"
+      "10:50 AM",
+      "1:00 PM",
+      "3:10 PM",
+      "9:45 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/fatherland/",
+    "letterboxd_url": "https://letterboxd.com/film/the-history-of-concrete/",
     "genres": [
-      "action",
-      "drama",
-      "thriller",
-      "tv-movie",
-      "war"
+      "comedy",
+      "documentary"
     ],
-    "runtime_mins": 106,
-    "rating": 3.11,
-    "rating_count": 2161,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/4/6/3/45463-fatherland-0-600-0-900-crop.jpg?v=8010ddd6d7"
+    "runtime_mins": 101,
+    "rating": 3.87,
+    "rating_count": 78244,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/3/5/1464835-the-history-of-concrete-0-600-0-900-crop.jpg?v=a9805b24e4"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "ONCE UPON A TIME IN HARLEM",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "It's a Wonderful Life",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/once-upon-a-time-in-harlem",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592643~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "12:20 PM"
+      "10:35 AM",
+      "1:15 PM",
+      "3:50 PM",
+      "6:45 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/once-upon-a-time-in-harlem/",
+    "letterboxd_url": "https://letterboxd.com/film/its-a-wonderful-life/",
+    "genres": [
+      "drama",
+      "family",
+      "fantasy"
+    ],
+    "runtime_mins": 130,
+    "rating": 4.45,
+    "rating_count": 825852,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/0/9/4/9/50949-it-s-a-wonderful-life-0-600-0-900-crop.jpg?v=64b72dd083"
+  },
+  {
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "Jean-Michel Basquiat",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592645~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "10:35 AM",
+      "12:50 PM",
+      "7:30 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/jean-michel-basquiat/",
     "genres": [
       "documentary"
     ],
-    "runtime_mins": 100,
-    "rating": 3.98,
-    "rating_count": 8723,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
+    "runtime_mins": 95,
+    "rating": 3.62,
+    "rating_count": 204,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/4/8/0/0/1044800-jean-michel-basquiat-0-600-0-900-crop.jpg?v=a401291a61"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "VOYAGE TO ITALY",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "Josephine",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/voyage-to-italy-rossellini-120-rossellini-120",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592655~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "12:15 PM"
+      "4:55 PM"
     ],
-    "letterboxd_url": null,
-    "genres": [],
-    "runtime_mins": null,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": null
+    "letterboxd_url": "https://letterboxd.com/film/josephine/",
+    "genres": [
+      "comedy",
+      "romance"
+    ],
+    "runtime_mins": 88,
+    "rating": 2.95,
+    "rating_count": 3088,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/2/4/7/143247-josephine-0-600-0-900-crop.jpg?v=3105e3a30d"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "VIVA ITALIA!",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "La Gradiva",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/viva-italia-rossellini-120-rossellini-120",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589585~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "2:25 PM"
+      "6:30 PM"
     ],
-    "letterboxd_url": null,
-    "genres": [],
-    "runtime_mins": null,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": null
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "GERMANY, YEAR ZERO",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://filmforum.org/film/germany-year-zero-rossellini-120",
-    "showtimes": [
-      "4:40 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/germany-year-zero/",
+    "letterboxd_url": "https://letterboxd.com/film/la-gradiva/",
     "genres": [
       "drama"
     ],
-    "runtime_mins": 74,
-    "rating": 4.01,
-    "rating_count": 37990,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/9/2/4/47924-germany-year-zero-0-600-0-900-crop.jpg?v=09fd857f5a"
+    "runtime_mins": 145,
+    "rating": 4.12,
+    "rating_count": 79254,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "FEAR",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "The Muppet Christmas Carol",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/fear-rossellini-120",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593253~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "6:25 PM"
+      "7:35 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/fear/",
+    "letterboxd_url": "https://letterboxd.com/film/the-muppet-christmas-carol/",
     "genres": [
-      "crime",
+      "comedy",
       "drama",
-      "mystery"
+      "family",
+      "fantasy",
+      "music"
     ],
-    "runtime_mins": 68,
-    "rating": 2.97,
-    "rating_count": 501,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/1/4/2/4/31424-fear-0-600-0-900-crop.jpg?v=acc5a91963"
+    "runtime_mins": 86,
+    "rating": 4.06,
+    "rating_count": 420207,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "ANNO UNO",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "Naza",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/anno-uno-rossellini-120",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592654~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "8:20 PM"
+      "5:35 PM",
+      "9:50 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/anno-uno/",
+    "letterboxd_url": "https://letterboxd.com/film/naza/",
     "genres": [
-      "drama",
-      "history"
+      "documentary"
     ],
-    "runtime_mins": 115,
-    "rating": 3.34,
-    "rating_count": 358,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/8/1/9/7/1/181971-year-one-1974-0-600-0-900-crop.jpg?v=d64c322c66"
+    "runtime_mins": 77,
+    "rating": 4.55,
+    "rating_count": 77030,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/2/0/6/1620206-naza-0-600-0-900-crop.jpg?v=c34667d5c5"
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM FORUM",
-    "title": "DOG STAR MAN",
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "Nuisance Bear",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://filmforum.org/film/dog-star-man",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592653~8722a542-64c1-4c0b-af02-c3e8a239d769&",
     "showtimes": [
-      "8:00 PM"
+      "2:50 PM",
+      "9:40 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/dog-star-man/",
+    "letterboxd_url": "https://letterboxd.com/film/nuisance-bear/",
+    "genres": [
+      "documentary"
+    ],
+    "runtime_mins": 15,
+    "rating": 3.47,
+    "rating_count": 1081,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/7/9/1/1/6/779116-nuisance-bear-0-600-0-900-crop.jpg?v=4aacfe8cd8"
+  },
+  {
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "Possible Love",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592646~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "11:05 AM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/possible-love/",
     "genres": [
       "drama"
     ],
-    "runtime_mins": 78,
-    "rating": 3.99,
-    "rating_count": 8563,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/5/3/8/8/9/353889-dog-star-man-0-600-0-900-crop.jpg?v=e0e825b349"
+    "runtime_mins": 167,
+    "rating": 4.12,
+    "rating_count": 72611,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc"
+  },
+  {
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "Rose",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592644~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "11:00 AM",
+      "2:30 PM",
+      "4:50 PM",
+      "7:15 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/rose/",
+    "genres": [
+      "drama"
+    ],
+    "runtime_mins": 93,
+    "rating": null,
+    "rating_count": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/13799-rose-0-600-0-900-crop.jpg?v=654bc93658"
+  },
+  {
+    "date": "2026-12-16",
+    "theater": "IFC CENTER",
+    "title": "Rose (Open Captioning)",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593183~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+    "showtimes": [
+      "9:25 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/rose/",
+    "genres": [
+      "drama"
+    ],
+    "runtime_mins": 93,
+    "rating": null,
+    "rating_count": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/9/13799-rose-0-600-0-900-crop.jpg?v=654bc93658"
   },
   {
     "date": "2026-12-10",
@@ -7189,7 +7011,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.64,
-    "rating_count": 1131,
+    "rating_count": 1136,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/3/9/1464939-the-friends-house-is-here-0-600-0-900-crop.jpg?v=7568d7e089"
   },
   {
@@ -7235,7 +7057,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.11,
-    "rating_count": 2161,
+    "rating_count": 2165,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/4/6/3/45463-fatherland-0-600-0-900-crop.jpg?v=8010ddd6d7"
   },
   {
@@ -7255,7 +7077,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -7275,7 +7097,7 @@
     ],
     "runtime_mins": 87,
     "rating": 3.89,
-    "rating_count": 11239,
+    "rating_count": 11249,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/5/7/2/9572-the-flowers-of-st-francis-0-600-0-900-crop.jpg?v=a4e025b63f"
   },
   {
@@ -7295,7 +7117,7 @@
     ],
     "runtime_mins": 125,
     "rating": 3.9,
-    "rating_count": 25055,
+    "rating_count": 25064,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/81/l8/kg/zl/kXTQQxB1ToE4bhOcFbEFdZiubCF-0-600-0-900-crop.jpg?v=c513307ba3"
   },
   {
@@ -7314,7 +7136,7 @@
     ],
     "runtime_mins": 107,
     "rating": 3.84,
-    "rating_count": 23298,
+    "rating_count": 23311,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/4/8/5/49485-stromboli-0-600-0-900-crop.jpg?v=0b7d69d524"
   },
   {
@@ -7334,7 +7156,7 @@
     ],
     "runtime_mins": 104,
     "rating": 4.17,
-    "rating_count": 84791,
+    "rating_count": 84828,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/7/5/2/51752-rome-open-city-0-600-0-900-crop.jpg?v=5f373e3c23"
   },
   {
@@ -7393,7 +7215,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.64,
-    "rating_count": 1131,
+    "rating_count": 1136,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/3/9/1464939-the-friends-house-is-here-0-600-0-900-crop.jpg?v=7568d7e089"
   },
   {
@@ -7439,7 +7261,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.11,
-    "rating_count": 2161,
+    "rating_count": 2165,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/4/6/3/45463-fatherland-0-600-0-900-crop.jpg?v=8010ddd6d7"
   },
   {
@@ -7459,7 +7281,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -7501,7 +7323,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.64,
-    "rating_count": 1131,
+    "rating_count": 1136,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/3/9/1464939-the-friends-house-is-here-0-600-0-900-crop.jpg?v=7568d7e089"
   },
   {
@@ -7547,7 +7369,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.11,
-    "rating_count": 2161,
+    "rating_count": 2165,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/4/6/3/45463-fatherland-0-600-0-900-crop.jpg?v=8010ddd6d7"
   },
   {
@@ -7567,7 +7389,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -7589,7 +7411,7 @@
     ],
     "runtime_mins": 129,
     "rating": 3.44,
-    "rating_count": 31773,
+    "rating_count": 31786,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/9/7/9/2/39792-the-parent-trap-0-600-0-900-crop.jpg?v=d74a5eac99"
   },
   {
@@ -7630,7 +7452,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.64,
-    "rating_count": 1131,
+    "rating_count": 1136,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/3/9/1464939-the-friends-house-is-here-0-600-0-900-crop.jpg?v=7568d7e089"
   },
   {
@@ -7676,7 +7498,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.11,
-    "rating_count": 2161,
+    "rating_count": 2165,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/4/6/3/45463-fatherland-0-600-0-900-crop.jpg?v=8010ddd6d7"
   },
   {
@@ -7696,7 +7518,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -7737,7 +7559,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.64,
-    "rating_count": 1131,
+    "rating_count": 1136,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/3/9/1464939-the-friends-house-is-here-0-600-0-900-crop.jpg?v=7568d7e089"
   },
   {
@@ -7783,7 +7605,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.11,
-    "rating_count": 2161,
+    "rating_count": 2165,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/4/6/3/45463-fatherland-0-600-0-900-crop.jpg?v=8010ddd6d7"
   },
   {
@@ -7803,7 +7625,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -7864,7 +7686,7 @@
     ],
     "runtime_mins": 97,
     "rating": 3.64,
-    "rating_count": 1131,
+    "rating_count": 1136,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/3/9/1464939-the-friends-house-is-here-0-600-0-900-crop.jpg?v=7568d7e089"
   },
   {
@@ -7909,7 +7731,7 @@
     ],
     "runtime_mins": 106,
     "rating": 3.11,
-    "rating_count": 2161,
+    "rating_count": 2165,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/4/6/3/45463-fatherland-0-600-0-900-crop.jpg?v=8010ddd6d7"
   },
   {
@@ -7929,7 +7751,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -7950,76 +7772,46 @@
     "poster_url": null
   },
   {
-    "date": "2026-12-09",
-    "theater": "ANTHOLOGY FILM ARCHIVES",
-    "title": "WHAT IS THE CITY: NYC BUSINESSES",
+    "date": "2026-12-16",
+    "theater": "FILM FORUM",
+    "title": "TO HOLD A MOUNTAIN",
     "director": "N/A",
     "year": "N/A",
-    "link": "https://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62388",
+    "link": "https://filmforum.org/film/to-hold-a-mountain",
     "showtimes": [
-      "6:15 PM"
+      "12:40 PM",
+      "3:00 PM",
+      "5:30 PM",
+      "7:50 PM"
     ],
-    "letterboxd_url": null,
+    "letterboxd_url": "https://letterboxd.com/film/to-hold-a-mountain/",
+    "genres": [
+      "documentary"
+    ],
+    "runtime_mins": 105,
+    "rating": 3.84,
+    "rating_count": 1853,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/9/1/3/1464913-to-hold-a-mountain-0-600-0-900-crop.jpg?v=a690729c19"
+  },
+  {
+    "date": "2026-12-16",
+    "theater": "FILM FORUM",
+    "title": "L'INNOCENTE",
+    "director": "N/A",
+    "year": "N/A",
+    "link": "https://filmforum.org/film/linnocente",
+    "showtimes": [
+      "12:20 PM",
+      "3:00 PM",
+      "5:40 PM",
+      "8:20 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/linnocente/",
     "genres": [],
     "runtime_mins": null,
     "rating": null,
     "rating_count": null,
-    "poster_url": null
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "ANTHOLOGY FILM ARCHIVES",
-    "title": "EVERY CONTACT LEAVES A TRACE",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62332",
-    "showtimes": [
-      "6:30 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/every-contact-leaves-a-trace/",
-    "genres": [
-      "documentary"
-    ],
-    "runtime_mins": 83,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/3/1/5/3/1433153-every-contact-leaves-a-trace-0-600-0-900-crop.jpg?v=37bf4d3fec"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "ANTHOLOGY FILM ARCHIVES",
-    "title": "BILL MOYERS JOURNAL: ROSEDALE: THE WAY IT IS",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62390",
-    "showtimes": [
-      "8:15 PM"
-    ],
-    "letterboxd_url": null,
-    "genres": [],
-    "runtime_mins": null,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": null
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "ANTHOLOGY FILM ARCHIVES",
-    "title": "EVERY CONTACT LEAVES A TRACE",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62333",
-    "showtimes": [
-      "8:45 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/every-contact-leaves-a-trace/",
-    "genres": [
-      "documentary"
-    ],
-    "runtime_mins": 83,
-    "rating": null,
-    "rating_count": null,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/3/3/1/5/3/1433153-every-contact-leaves-a-trace-0-600-0-900-crop.jpg?v=37bf4d3fec"
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/4/8/9/0/4/648904-who-was-guilty-0-600-0-900-crop.jpg?v=eeec8ef71b"
   },
   {
     "date": "2026-12-10",
@@ -8202,7 +7994,7 @@
     ],
     "runtime_mins": 79,
     "rating": 3.46,
-    "rating_count": 199120,
+    "rating_count": 199220,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/3/6/6/47366-the-sword-in-the-stone-0-600-0-900-crop.jpg?v=1983eb1914"
   },
   {
@@ -8242,7 +8034,7 @@
     ],
     "runtime_mins": 81,
     "rating": 3.38,
-    "rating_count": 37876,
+    "rating_count": 37892,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/fg/j2/h8/r6/wDnuXtSyX6oUWWBILreVBUDn8Ci-0-600-0-900-crop.jpg?v=33c916e172"
   },
   {
@@ -8316,7 +8108,7 @@
     ],
     "runtime_mins": 79,
     "rating": 3.34,
-    "rating_count": 944,
+    "rating_count": 945,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/2/8/3/8/32838-the-magician-0-600-0-900-crop.jpg?v=031a721ded"
   },
   {
@@ -8354,7 +8146,7 @@
     ],
     "runtime_mins": 111,
     "rating": 2.52,
-    "rating_count": 6812,
+    "rating_count": 6816,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/0/5/5/1/20551-the-tempest-0-600-0-900-crop.jpg?v=a0de6b01e7"
   },
   {
@@ -8375,7 +8167,7 @@
     ],
     "runtime_mins": 79,
     "rating": 3.46,
-    "rating_count": 199120,
+    "rating_count": 199220,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/3/6/6/47366-the-sword-in-the-stone-0-600-0-900-crop.jpg?v=1983eb1914"
   },
   {
@@ -8430,7 +8222,7 @@
     ],
     "runtime_mins": 79,
     "rating": 3.34,
-    "rating_count": 944,
+    "rating_count": 945,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/2/8/3/8/32838-the-magician-0-600-0-900-crop.jpg?v=031a721ded"
   },
   {
@@ -8451,7 +8243,7 @@
     ],
     "runtime_mins": 111,
     "rating": 2.52,
-    "rating_count": 6812,
+    "rating_count": 6816,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/0/5/5/1/20551-the-tempest-0-600-0-900-crop.jpg?v=a0de6b01e7"
   },
   {
@@ -8506,7 +8298,7 @@
     ],
     "runtime_mins": 81,
     "rating": 3.38,
-    "rating_count": 37876,
+    "rating_count": 37892,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/fg/j2/h8/r6/wDnuXtSyX6oUWWBILreVBUDn8Ci-0-600-0-900-crop.jpg?v=33c916e172"
   },
   {
@@ -8527,7 +8319,7 @@
     ],
     "runtime_mins": 111,
     "rating": 2.52,
-    "rating_count": 6812,
+    "rating_count": 6816,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/0/5/5/1/20551-the-tempest-0-600-0-900-crop.jpg?v=a0de6b01e7"
   },
   {
@@ -8565,7 +8357,7 @@
     ],
     "runtime_mins": 79,
     "rating": 3.46,
-    "rating_count": 199120,
+    "rating_count": 199220,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/3/6/6/47366-the-sword-in-the-stone-0-600-0-900-crop.jpg?v=1983eb1914"
   },
   {
@@ -9130,26 +8922,6 @@
     "poster_url": null
   },
   {
-    "date": "2026-12-09",
-    "theater": "FILM AT LINCOLN CENTER",
-    "title": "All of a Sudden",
-    "director": "Ryûsuke Hamaguchi",
-    "year": "2026",
-    "link": "https://www.filmlinc.org/films/all-of-a-sudden/",
-    "showtimes": [
-      "4:00 PM",
-      "7:45 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/all-of-a-sudden-2026/",
-    "genres": [
-      "drama"
-    ],
-    "runtime_mins": 197,
-    "rating": 4.23,
-    "rating_count": 43926,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
-  },
-  {
     "date": "2026-12-10",
     "theater": "FILM AT LINCOLN CENTER",
     "title": "All of a Sudden",
@@ -9157,7 +8929,6 @@
     "year": "2026",
     "link": "https://www.filmlinc.org/films/all-of-a-sudden/",
     "showtimes": [
-      "12:15 PM",
       "4:00 PM",
       "7:45 PM"
     ],
@@ -9167,7 +8938,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -9188,7 +8959,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -9209,7 +8980,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -9230,7 +9001,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -9251,18 +9022,38 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
+    "theater": "FILM AT LINCOLN CENTER",
+    "title": "All of a Sudden",
+    "director": "Ryûsuke Hamaguchi",
+    "year": "2026",
+    "link": "https://www.filmlinc.org/films/all-of-a-sudden/",
+    "showtimes": [
+      "12:15 PM",
+      "4:00 PM",
+      "7:45 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/all-of-a-sudden-2026/",
+    "genres": [
+      "drama"
+    ],
+    "runtime_mins": 197,
+    "rating": 4.23,
+    "rating_count": 44390,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
+  },
+  {
+    "date": "2026-12-10",
     "theater": "FILM AT LINCOLN CENTER",
     "title": "Bitter Christmas",
     "director": "Pedro Almodóvar",
     "year": "2026",
     "link": "https://www.filmlinc.org/films/bitter-christmas/",
     "showtimes": [
-      "1:15 PM",
       "3:45 PM",
       "6:15 PM"
     ],
@@ -9273,29 +9064,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.14,
-    "rating_count": 73635,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801"
-  },
-  {
-    "date": "2026-12-10",
-    "theater": "FILM AT LINCOLN CENTER",
-    "title": "Bitter Christmas",
-    "director": "Pedro Almodóvar",
-    "year": "2026",
-    "link": "https://www.filmlinc.org/films/bitter-christmas/",
-    "showtimes": [
-      "1:15 PM",
-      "3:45 PM",
-      "6:15 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/bitter-christmas/",
-    "genres": [
-      "comedy",
-      "drama"
-    ],
-    "runtime_mins": 111,
-    "rating": 3.14,
-    "rating_count": 73635,
+    "rating_count": 73758,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801"
   },
   {
@@ -9316,7 +9085,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.14,
-    "rating_count": 73635,
+    "rating_count": 73758,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801"
   },
   {
@@ -9337,7 +9106,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.14,
-    "rating_count": 73635,
+    "rating_count": 73758,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801"
   },
   {
@@ -9358,7 +9127,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.14,
-    "rating_count": 73635,
+    "rating_count": 73758,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801"
   },
   {
@@ -9379,29 +9148,28 @@
     ],
     "runtime_mins": 111,
     "rating": 3.14,
-    "rating_count": 73635,
+    "rating_count": 73758,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801"
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-15",
     "theater": "FILM AT LINCOLN CENTER",
-    "title": "Fatherland",
-    "director": "Paweł Pawlikowski",
+    "title": "Bitter Christmas",
+    "director": "Pedro Almodóvar",
     "year": "2026",
-    "link": "https://www.filmlinc.org/films/fatherland/",
+    "link": "https://www.filmlinc.org/films/bitter-christmas/",
     "showtimes": [
-      "1:00 PM",
-      "8:30 PM"
+      "1:15 PM"
     ],
-    "letterboxd_url": "https://letterboxd.com/film/fatherland-2026/",
+    "letterboxd_url": "https://letterboxd.com/film/bitter-christmas/",
     "genres": [
-      "drama",
-      "history"
+      "comedy",
+      "drama"
     ],
-    "runtime_mins": 82,
-    "rating": 3.66,
-    "rating_count": 74965,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/3/1/8/1315318-fatherland-2026-0-600-0-900-crop.jpg?v=6995cce652"
+    "runtime_mins": 111,
+    "rating": 3.14,
+    "rating_count": 73758,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/8/1/4/3/7/981437-bitter-christmas-0-600-0-900-crop.jpg?v=e53e0d2801"
   },
   {
     "date": "2026-12-10",
@@ -9411,7 +9179,6 @@
     "year": "2026",
     "link": "https://www.filmlinc.org/films/fatherland/",
     "showtimes": [
-      "1:00 PM",
       "8:30 PM"
     ],
     "letterboxd_url": "https://letterboxd.com/film/fatherland-2026/",
@@ -9420,8 +9187,8 @@
       "history"
     ],
     "runtime_mins": 82,
-    "rating": 3.66,
-    "rating_count": 74965,
+    "rating": 3.65,
+    "rating_count": 76248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/3/1/8/1315318-fatherland-2026-0-600-0-900-crop.jpg?v=6995cce652"
   },
   {
@@ -9441,8 +9208,8 @@
       "history"
     ],
     "runtime_mins": 82,
-    "rating": 3.66,
-    "rating_count": 74965,
+    "rating": 3.65,
+    "rating_count": 76248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/3/1/8/1315318-fatherland-2026-0-600-0-900-crop.jpg?v=6995cce652"
   },
   {
@@ -9462,8 +9229,8 @@
       "history"
     ],
     "runtime_mins": 82,
-    "rating": 3.66,
-    "rating_count": 74965,
+    "rating": 3.65,
+    "rating_count": 76248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/3/1/8/1315318-fatherland-2026-0-600-0-900-crop.jpg?v=6995cce652"
   },
   {
@@ -9483,8 +9250,8 @@
       "history"
     ],
     "runtime_mins": 82,
-    "rating": 3.66,
-    "rating_count": 74965,
+    "rating": 3.65,
+    "rating_count": 76248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/3/1/8/1315318-fatherland-2026-0-600-0-900-crop.jpg?v=6995cce652"
   },
   {
@@ -9504,8 +9271,28 @@
       "history"
     ],
     "runtime_mins": 82,
-    "rating": 3.66,
-    "rating_count": 74965,
+    "rating": 3.65,
+    "rating_count": 76248,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/3/1/8/1315318-fatherland-2026-0-600-0-900-crop.jpg?v=6995cce652"
+  },
+  {
+    "date": "2026-12-15",
+    "theater": "FILM AT LINCOLN CENTER",
+    "title": "Fatherland",
+    "director": "Paweł Pawlikowski",
+    "year": "2026",
+    "link": "https://www.filmlinc.org/films/fatherland/",
+    "showtimes": [
+      "1:00 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/fatherland-2026/",
+    "genres": [
+      "drama",
+      "history"
+    ],
+    "runtime_mins": 82,
+    "rating": 3.65,
+    "rating_count": 76248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/3/1/8/1315318-fatherland-2026-0-600-0-900-crop.jpg?v=6995cce652"
   },
   {
@@ -9528,7 +9315,7 @@
     ],
     "runtime_mins": 116,
     "rating": 3.9,
-    "rating_count": 5504,
+    "rating_count": 5521,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/4/7/9/5/74795-goodbye-south-goodbye-0-600-0-900-crop.jpg?v=bd5a3f3619"
   },
   {
@@ -9551,7 +9338,7 @@
     ],
     "runtime_mins": 116,
     "rating": 3.9,
-    "rating_count": 5504,
+    "rating_count": 5521,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/4/7/9/5/74795-goodbye-south-goodbye-0-600-0-900-crop.jpg?v=bd5a3f3619"
   },
   {
@@ -9574,7 +9361,7 @@
     ],
     "runtime_mins": 116,
     "rating": 3.9,
-    "rating_count": 5504,
+    "rating_count": 5521,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/4/7/9/5/74795-goodbye-south-goodbye-0-600-0-900-crop.jpg?v=bd5a3f3619"
   },
   {
@@ -9597,7 +9384,7 @@
     ],
     "runtime_mins": 116,
     "rating": 3.9,
-    "rating_count": 5504,
+    "rating_count": 5521,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/4/7/9/5/74795-goodbye-south-goodbye-0-600-0-900-crop.jpg?v=bd5a3f3619"
   },
   {
@@ -9620,7 +9407,7 @@
     ],
     "runtime_mins": 116,
     "rating": 3.9,
-    "rating_count": 5504,
+    "rating_count": 5521,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/4/7/9/5/74795-goodbye-south-goodbye-0-600-0-900-crop.jpg?v=bd5a3f3619"
   },
   {
@@ -9643,7 +9430,7 @@
     ],
     "runtime_mins": 116,
     "rating": 3.9,
-    "rating_count": 5504,
+    "rating_count": 5521,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/4/7/9/5/74795-goodbye-south-goodbye-0-600-0-900-crop.jpg?v=bd5a3f3619"
   },
   {
@@ -9662,7 +9449,7 @@
     ],
     "runtime_mins": 145,
     "rating": 4.12,
-    "rating_count": 78690,
+    "rating_count": 79254,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
   },
   {
@@ -9684,7 +9471,7 @@
     ],
     "runtime_mins": 145,
     "rating": 4.12,
-    "rating_count": 78690,
+    "rating_count": 79254,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
   },
   {
@@ -9706,7 +9493,7 @@
     ],
     "runtime_mins": 145,
     "rating": 4.12,
-    "rating_count": 78690,
+    "rating_count": 79254,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
   },
   {
@@ -9728,7 +9515,7 @@
     ],
     "runtime_mins": 145,
     "rating": 4.12,
-    "rating_count": 78690,
+    "rating_count": 79254,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
   },
   {
@@ -9750,7 +9537,7 @@
     ],
     "runtime_mins": 145,
     "rating": 4.12,
-    "rating_count": 78690,
+    "rating_count": 79254,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
   },
   {
@@ -9772,31 +9559,8 @@
     ],
     "runtime_mins": 145,
     "rating": 4.12,
-    "rating_count": 78690,
+    "rating_count": 79254,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "FILM AT LINCOLN CENTER",
-    "title": "Minotaur",
-    "director": "Andrey Zvyagintsev",
-    "year": "2026",
-    "link": "https://www.filmlinc.org/films/minotaur/",
-    "showtimes": [
-      "3:00 PM",
-      "6:00 PM",
-      "8:45 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/minotaur-2026/",
-    "genres": [
-      "crime",
-      "drama",
-      "thriller"
-    ],
-    "runtime_mins": 142,
-    "rating": 3.7,
-    "rating_count": 44367,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
     "date": "2026-12-10",
@@ -9818,7 +9582,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -9841,7 +9605,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -9864,7 +9628,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -9887,7 +9651,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -9908,7 +9672,30 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
+  },
+  {
+    "date": "2026-12-15",
+    "theater": "FILM AT LINCOLN CENTER",
+    "title": "Minotaur",
+    "director": "Andrey Zvyagintsev",
+    "year": "2026",
+    "link": "https://www.filmlinc.org/films/minotaur/",
+    "showtimes": [
+      "3:00 PM",
+      "6:00 PM",
+      "8:45 PM"
+    ],
+    "letterboxd_url": "https://letterboxd.com/film/minotaur-2026/",
+    "genres": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "runtime_mins": 142,
+    "rating": 3.7,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -9927,7 +9714,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -9946,7 +9733,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -9965,7 +9752,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -9984,7 +9771,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -10003,7 +9790,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -10022,7 +9809,7 @@
     ],
     "runtime_mins": 100,
     "rating": 3.98,
-    "rating_count": 8723,
+    "rating_count": 8830,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-600-0-900-crop.jpg?v=fd01dec086"
   },
   {
@@ -10043,7 +9830,7 @@
     ],
     "runtime_mins": 123,
     "rating": 3.38,
-    "rating_count": 20189,
+    "rating_count": 20195,
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/aq/49/ks/ru/yoZo1edkw1WtkV7wiyttAy7lGPG-0-600-0-900-crop.jpg?v=2b0eba20c8"
   },
   {
@@ -10063,139 +9850,8 @@
     ],
     "runtime_mins": 85,
     "rating": 3.69,
-    "rating_count": 18993,
+    "rating_count": 19002,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/9/9/8/6/49986-the-golem-how-he-came-into-the-world-0-600-0-900-crop.jpg?v=3f288f04aa"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "BAM",
-    "title": "Elsinore",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://www.bam.org/film/2026/elsinore#performanceHeader",
-    "showtimes": [
-      "3:50 PM",
-      "6:40 PM",
-      "9:10 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/elsinore/",
-    "genres": [
-      "drama"
-    ],
-    "runtime_mins": 111,
-    "rating": 3.91,
-    "rating_count": 34151,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "BAM",
-    "title": "Minotaur",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://commerce.bam.org/production/59770",
-    "showtimes": [
-      "3:45 PM",
-      "6:30 PM",
-      "9:15 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/minotaur-2026/",
-    "genres": [
-      "crime",
-      "drama",
-      "thriller"
-    ],
-    "runtime_mins": 142,
-    "rating": 3.7,
-    "rating_count": 44367,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "BAM",
-    "title": "Wild Horse Nine",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://commerce.bam.org/production/59230",
-    "showtimes": [
-      "4:10 PM",
-      "6:50 PM",
-      "9:20 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/wild-horse-nine/",
-    "genres": [
-      "comedy",
-      "crime",
-      "thriller"
-    ],
-    "runtime_mins": 117,
-    "rating": 4.14,
-    "rating_count": 415505,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "BAM",
-    "title": "You Can See Everything",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://www.bam.org/film/2026/you-can-see-everything#performanceHeader",
-    "showtimes": [
-      "3:45 PM",
-      "7:15 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/you-can-see-everything/",
-    "genres": [
-      "documentary"
-    ],
-    "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "BAM",
-    "title": "Paper Tiger",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://commerce.bam.org/production/59933",
-    "showtimes": [
-      "4:15 PM",
-      "6:45 PM",
-      "9:30 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/paper-tiger/",
-    "genres": [
-      "adventure",
-      "drama"
-    ],
-    "runtime_mins": 100,
-    "rating": 3.18,
-    "rating_count": 333,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/1/2/4/85124-paper-tiger-0-600-0-900-crop.jpg?v=355717e725"
-  },
-  {
-    "date": "2026-12-09",
-    "theater": "BAM",
-    "title": "Club Kid",
-    "director": "N/A",
-    "year": "N/A",
-    "link": "https://commerce.bam.org/production/59717",
-    "showtimes": [
-      "4:20 PM",
-      "7:00 PM",
-      "9:30 PM"
-    ],
-    "letterboxd_url": "https://letterboxd.com/film/club-kid/",
-    "genres": [
-      "comedy",
-      "drama"
-    ],
-    "runtime_mins": 122,
-    "rating": 4.42,
-    "rating_count": 284575,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
     "date": "2026-12-10",
@@ -10214,7 +9870,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -10235,7 +9891,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -10272,7 +9928,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -10294,7 +9950,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -10312,8 +9968,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -10357,7 +10013,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -10379,7 +10035,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -10401,7 +10057,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -10422,7 +10078,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -10446,7 +10102,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -10465,8 +10121,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -10511,7 +10167,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -10533,7 +10189,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -10555,7 +10211,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -10576,7 +10232,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -10600,7 +10256,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -10645,7 +10301,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -10664,8 +10320,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -10687,7 +10343,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -10709,7 +10365,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -10730,7 +10386,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -10776,7 +10432,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -10799,7 +10455,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -10818,8 +10474,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -10841,7 +10497,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -10862,7 +10518,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -10882,7 +10538,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -10925,7 +10581,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -10944,8 +10600,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -10967,7 +10623,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -10989,7 +10645,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -11010,7 +10666,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -11030,7 +10686,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -11073,7 +10729,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -11092,8 +10748,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -11115,7 +10771,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -11137,7 +10793,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -11178,7 +10834,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -11198,7 +10854,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -11217,8 +10873,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -11241,7 +10897,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -11263,7 +10919,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -11285,7 +10941,7 @@
     ],
     "runtime_mins": 142,
     "rating": 3.7,
-    "rating_count": 44367,
+    "rating_count": 45248,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-600-0-900-crop.jpg?v=e55e5e7945"
   },
   {
@@ -11325,7 +10981,7 @@
     ],
     "runtime_mins": 111,
     "rating": 3.91,
-    "rating_count": 34151,
+    "rating_count": 35962,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -11345,7 +11001,7 @@
     ],
     "runtime_mins": 197,
     "rating": 4.23,
-    "rating_count": 43926,
+    "rating_count": 44390,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/3/1353403-all-of-a-sudden-2026-0-600-0-900-crop.jpg?v=193035b8b9"
   },
   {
@@ -11365,8 +11021,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11384,8 +11040,8 @@
       "documentary"
     ],
     "runtime_mins": 175,
-    "rating": 4.6,
-    "rating_count": 1445158,
+    "rating": 4.59,
+    "rating_count": 1465586,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
   },
   {
@@ -11408,7 +11064,7 @@
     ],
     "runtime_mins": 117,
     "rating": 4.14,
-    "rating_count": 415505,
+    "rating_count": 418958,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c"
   },
   {
@@ -11430,7 +11086,7 @@
     ],
     "runtime_mins": 122,
     "rating": 4.42,
-    "rating_count": 284575,
+    "rating_count": 293221,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
   },
   {
@@ -11451,8 +11107,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11473,8 +11129,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11495,8 +11151,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11516,8 +11172,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11537,8 +11193,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11558,8 +11214,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11579,8 +11235,8 @@
       "science-fiction"
     ],
     "runtime_mins": 151,
-    "rating": null,
-    "rating_count": null,
+    "rating": 3.89,
+    "rating_count": 5669,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
   },
   {
@@ -11602,7 +11258,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11625,7 +11281,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11648,7 +11304,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11672,7 +11328,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11695,7 +11351,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11719,7 +11375,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11742,7 +11398,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11766,7 +11422,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11789,7 +11445,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11813,7 +11469,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11836,7 +11492,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11860,7 +11516,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11882,7 +11538,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11905,7 +11561,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11929,7 +11585,7 @@
       "mystery",
       "thriller"
     ],
-    "runtime_mins": 120,
+    "runtime_mins": 121,
     "rating": null,
     "rating_count": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
@@ -11952,7 +11608,7 @@
     ],
     "runtime_mins": 88,
     "rating": 3.45,
-    "rating_count": 1200,
+    "rating_count": 1201,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/6/4/0/5/26405-the-debut-0-600-0-900-crop.jpg?v=0f3fd3c9b3"
   },
   {
@@ -11974,7 +11630,7 @@
     ],
     "runtime_mins": 120,
     "rating": 3.74,
-    "rating_count": 12680,
+    "rating_count": 13662,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-600-0-900-crop.jpg?v=fa18cd163d"
   },
   {
