@@ -1002,20 +1002,50 @@ def scrape_film_at_lincoln_center():
     return all_data
 
 
-def scrape_bam(driver):
+def scrape_bam(driver, months_ahead=3):
     """Scrape BAM from bam.org/calendar (needs Selenium — calendar is JS-rendered).
 
     Rendered structure: div.calendarblock carries the date in its id
     ("2026-11-01") and one button.eventblock per event, with the title in
     data-name and showtimes in ul.timeblock > li.cal_time.
+
+    The calendar shows a five-week window and ignores month URL params, so
+    advancing months means clicking button.calendarArrowRight. Views overlap at
+    the edges, hence the dedupe on the way out.
     """
     print("\nScraping BAM...")
     all_data = []
+    seen = set()
     try:
         driver.get("https://www.bam.org/calendar?v=film")
         time.sleep(8)
-        soup = BeautifulSoup(driver.page_source, 'html.parser')
 
+        for view in range(months_ahead + 1):
+            soup = BeautifulSoup(driver.page_source, 'html.parser')
+            _parse_bam_view(soup, all_data, seen)
+
+            if view == months_ahead:
+                break
+            arrows = driver.find_elements(By.CSS_SELECTOR, "button.calendarArrowRight")
+            if not arrows:
+                break
+            try:
+                driver.execute_script("arguments[0].click();", arrows[0])
+                time.sleep(5)
+            except Exception as e:
+                print(f"  BAM month advance failed: {e}")
+                break
+
+    except Exception as e:
+        print(f"  BAM scrape error: {e}")
+
+    print(f"  Got {len(all_data)} BAM screenings")
+    return all_data
+
+
+def _parse_bam_view(soup, all_data, seen):
+    """Pull film events out of one rendered BAM calendar view."""
+    try:
         for block in soup.find_all('div', class_='calendarblock'):
             date_str = block.get('id', '')
             if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date_str):
@@ -1030,6 +1060,9 @@ def scrape_bam(driver):
                     title = name_span.get_text(strip=True) if name_span else ''
                 if not title:
                     continue
+                if (date_str, title) in seen:
+                    continue
+                seen.add((date_str, title))
 
                 showtimes = []
                 for li in ev.find_all('li', class_='cal_time'):
@@ -1056,10 +1089,7 @@ def scrape_bam(driver):
                 })
 
     except Exception as e:
-        print(f"  BAM scrape error: {e}")
-
-    print(f"  Got {len(all_data)} BAM screenings")
-    return all_data
+        print(f"  BAM view parse error: {e}")
 
 
 def master_scrape(num_days=30):
