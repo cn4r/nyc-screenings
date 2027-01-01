@@ -2,103 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NYC Movie Calendar//
 BEGIN:VEVENT
-SUMMARY:Fantasia @ METROGRAPH
-DTSTART:20261231T110000
-DTEND:20261231T130000
-DESCRIPTION:Dir: James Algar\, Samuel Armstrong\, Ford Beebe Jr. (1940)\nh
- ttps://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&tx
- tSessionId=31720
-LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31720
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Gold Rush @ METROGRAPH
-DTSTART:20261231T113000
-DTEND:20261231T133000
-DESCRIPTION:Dir: Charlie Chaplin (1925)\nhttps://t.metrograph.com/Ticketin
- g/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31721
-LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31721
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Sacrifice @ METROGRAPH
-DTSTART:20261231T133500
-DTEND:20261231T153500
-DESCRIPTION:Dir: Andrei Tarkovsky (1986)\nhttps://t.metrograph.com/Ticketi
- ng/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31762
-LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31762
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Parasite @ METROGRAPH
-DTSTART:20261231T134500
-DTEND:20261231T154500
-DESCRIPTION:Dir: Bong Joon Ho (2019)\nhttps://t.metrograph.com/Ticketing/v
- isSelectTickets.aspx?cinemacode=9999&txtSessionId=31722
-LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31722
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Hudsucker Proxy @ METROGRAPH
-DTSTART:20261231T163000
-DTEND:20261231T183000
-DESCRIPTION:Dir: Joel Coen (1994)\nhttps://metrograph.com/film/9999001225-
- the-hudsucker-proxy/
-LOCATION:METROGRAPH
-URL:https://metrograph.com/film/9999001225-the-hudsucker-proxy/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:From Russia with Love @ METROGRAPH
-DTSTART:20261231T163000
-DTEND:20261231T183000
-DESCRIPTION:Dir: Terence  Young (1963)\nhttps://t.metrograph.com/Ticketing
- /visSelectTickets.aspx?cinemacode=9999&txtSessionId=31724
-LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31724
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Snowpiercer [35mm] @ METROGRAPH
-DTSTART:20261231T185000
-DTEND:20261231T205000
-DESCRIPTION:Dir: Bong Joon Ho (2013)\nhttps://t.metrograph.com/Ticketing/v
- isSelectTickets.aspx?cinemacode=9999&txtSessionId=31726
-LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31726
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Under The Skin @ METROGRAPH
-DTSTART:20261231T191000
-DTEND:20261231T211000
-DESCRIPTION:Dir: Jonathan  Glazer (2013)\nhttps://metrograph.com/film/9999
- 003246-under-the-skin/
-LOCATION:METROGRAPH
-URL:https://metrograph.com/film/9999003246-under-the-skin/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Phantom Thread [35mm] @ METROGRAPH
-DTSTART:20261231T213000
-DTEND:20261231T233000
-DESCRIPTION:Dir: Paul Thomas Anderson (2017)\nhttps://metrograph.com/film/
- 9999001750-phantom-thread-35mm/
-LOCATION:METROGRAPH
-URL:https://metrograph.com/film/9999001750-phantom-thread-35mm/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Millennium Mambo @ METROGRAPH
-DTSTART:20261231T214000
-DTEND:20261231T234000
-DESCRIPTION:Dir: Hou Hsiao-hsien (2001)\nhttps://metrograph.com/film/99990
- 01804-millennium-mambo/
-LOCATION:METROGRAPH
-URL:https://metrograph.com/film/9999001804-millennium-mambo/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Il Posto @ METROGRAPH
 DTSTART:20270101T110000
 DTEND:20270101T130000
@@ -188,21 +91,19 @@ BEGIN:VEVENT
 SUMMARY:Thief @ METROGRAPH
 DTSTART:20270101T220000
 DTEND:20270102T000000
-DESCRIPTION:Dir: Michael Mann (1981)\nhttps://t.metrograph.com/Ticketing/v
- isSelectTickets.aspx?cinemacode=9999&txtSessionId=31740
+DESCRIPTION:Dir: Michael Mann (1981)\nhttps://metrograph.com/film/99990009
+ 74-thief/
 LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31740
+URL:https://metrograph.com/film/9999000974-thief/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eyes Wide Shut @ METROGRAPH
 DTSTART:20270101T221000
 DTEND:20270102T001000
-DESCRIPTION:Dir: Stanley Kubrick (1999)\nhttps://t.metrograph.com/Ticketin
- g/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31739
+DESCRIPTION:Dir: Stanley Kubrick (1999)\nhttps://metrograph.com/film/99990
+ 00045-eyes-wide-shut/
 LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31739
+URL:https://metrograph.com/film/9999000045-eyes-wide-shut/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Land Before Time @ METROGRAPH
@@ -625,11 +526,10 @@ BEGIN:VEVENT
 SUMMARY:Chronovisor @ METROGRAPH
 DTSTART:20270106T185000
 DTEND:20270106T205000
-DESCRIPTION:Dir: Jack Auen\, Kevin Walker (2026)\nhttps://t.metrograph.com
- /Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31881
+DESCRIPTION:Dir: Jack Auen\, Kevin Walker (2026)\nhttps://metrograph.com/f
+ ilm/9999005130-chronovisor/
 LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31881
+URL:https://metrograph.com/film/9999005130-chronovisor/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Tale of Winter @ METROGRAPH
@@ -958,6 +858,338 @@ DESCRIPTION:Dir: John Carpenter (1976)\nhttps://t.metrograph.com/Ticketing
 LOCATION:METROGRAPH
 URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
  99&txtSessionId=31814
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Godfather Part II @ METROGRAPH
+DTSTART:20270111T130000
+DTEND:20270111T150000
+DESCRIPTION:Dir: Francis Ford  Coppola (1974)\nhttps://t.metrograph.com/Ti
+ cketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31926
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31926
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ikiru @ METROGRAPH
+DTSTART:20270111T140000
+DTEND:20270111T160000
+DESCRIPTION:Dir: Akira Kurosawa (1952)\nhttps://t.metrograph.com/Ticketing
+ /visSelectTickets.aspx?cinemacode=9999&txtSessionId=31927
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31927
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Phantom Thread [35mm] @ METROGRAPH
+DTSTART:20270111T165000
+DTEND:20270111T185000
+DESCRIPTION:Dir: Paul Thomas Anderson (2017)\nhttps://t.metrograph.com/Tic
+ keting/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31928
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31928
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minotaur @ METROGRAPH
+DTSTART:20270111T170000
+DTEND:20270111T190000
+DESCRIPTION:Dir: Andrey Zvyagintsev (2026)\nhttps://t.metrograph.com/Ticke
+ ting/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31933
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31933
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Black Narcissus @ METROGRAPH
+DTSTART:20270111T193000
+DTEND:20270111T213000
+DESCRIPTION:Dir: Michael Powell\, Emeric Pressburger (1947)\nhttps://t.met
+ rograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=3
+ 1929
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31929
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:King Kong @ METROGRAPH
+DTSTART:20270111T194500
+DTEND:20270111T214500
+DESCRIPTION:Dir: Merian C.  Cooper\, Ernest B.  Schoedsack (1933)\nhttps:/
+ /t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessi
+ onId=31932
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31932
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chronovisor @ METROGRAPH
+DTSTART:20270111T214500
+DTEND:20270111T234500
+DESCRIPTION:Dir: Jack Auen\, Kevin Walker (2026)\nhttps://t.metrograph.com
+ /Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31930
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31930
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hole [35mm] @ METROGRAPH
+DTSTART:20270111T215000
+DTEND:20270111T235000
+DESCRIPTION:Dir: Tsai Ming-liang (1998)\nhttps://t.metrograph.com/Ticketin
+ g/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31931
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31931
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carol [DCP] @ METROGRAPH
+DTSTART:20270112T131000
+DTEND:20270112T151000
+DESCRIPTION:Dir: Todd Haynes (2015)\nhttps://t.metrograph.com/Ticketing/vi
+ sSelectTickets.aspx?cinemacode=9999&txtSessionId=31934
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31934
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:From Russia with Love @ METROGRAPH
+DTSTART:20270112T140000
+DTEND:20270112T160000
+DESCRIPTION:Dir: Terence  Young (1963)\nhttps://t.metrograph.com/Ticketing
+ /visSelectTickets.aspx?cinemacode=9999&txtSessionId=31941
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31941
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fanny and Alexander (Theatrical version) @ METROGRAPH
+DTSTART:20270112T153500
+DTEND:20270112T173500
+DESCRIPTION:Dir: Ingmar Bergman (1982)\nhttps://t.metrograph.com/Ticketing
+ /visSelectTickets.aspx?cinemacode=9999&txtSessionId=31935
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31935
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Moolaadé @ METROGRAPH
+DTSTART:20270112T163000
+DTEND:20270112T183000
+DESCRIPTION:Dir: Ousmane Sembène (2003)\nhttps://t.metrograph.com/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31940
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31940
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chronovisor @ METROGRAPH
+DTSTART:20270112T191000
+DTEND:20270112T211000
+DESCRIPTION:Dir: Jack Auen\, Kevin Walker (2026)\nhttps://t.metrograph.com
+ /Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31936
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31936
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Il Posto @ METROGRAPH
+DTSTART:20270112T191500
+DTEND:20270112T211500
+DESCRIPTION:Dir: Ermanno Olmi (1961)\nhttps://t.metrograph.com/Ticketing/v
+ isSelectTickets.aspx?cinemacode=9999&txtSessionId=31939
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31939
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stalker @ METROGRAPH
+DTSTART:20270112T211500
+DTEND:20270112T231500
+DESCRIPTION:Dir: Andrei Tarkovsky (1979)\nhttps://t.metrograph.com/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31937
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31937
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Hard With A Vengeance @ METROGRAPH
+DTSTART:20270112T213000
+DTEND:20270112T233000
+DESCRIPTION:Dir: John McTiernan (1995)\nhttps://t.metrograph.com/Ticketing
+ /visSelectTickets.aspx?cinemacode=9999&txtSessionId=31938
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31938
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boogie Nights @ METROGRAPH
+DTSTART:20270113T140000
+DTEND:20270113T160000
+DESCRIPTION:Dir: Paul Thomas Anderson (1997)\nhttps://t.metrograph.com/Tic
+ keting/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31942
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31942
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minotaur @ METROGRAPH
+DTSTART:20270113T143000
+DTEND:20270113T163000
+DESCRIPTION:Dir: Andrey Zvyagintsev (2026)\nhttps://t.metrograph.com/Ticke
+ ting/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31943
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31943
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Metropolitan @ METROGRAPH
+DTSTART:20270113T170000
+DTEND:20270113T190000
+DESCRIPTION:Dir: Whit Stillman (1990)\nhttps://t.metrograph.com/Ticketing/
+ visSelectTickets.aspx?cinemacode=9999&txtSessionId=31944
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31944
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tabu: A Story of the South Seas @ METROGRAPH
+DTSTART:20270113T171500
+DTEND:20270113T191500
+DESCRIPTION:Dir: F. W. Murnau (1931)\nhttps://t.metrograph.com/Ticketing/v
+ isSelectTickets.aspx?cinemacode=9999&txtSessionId=31949
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31949
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Conformist @ METROGRAPH
+DTSTART:20270113T191000
+DTEND:20270113T211000
+DESCRIPTION:Dir: Bernardo  Bertolucci (1970)\nhttps://t.metrograph.com/Tic
+ keting/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31945
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31945
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pather Panchali @ METROGRAPH
+DTSTART:20270113T191500
+DTEND:20270113T211500
+DESCRIPTION:Dir: Satyajit Ray (1955)\nhttps://t.metrograph.com/Ticketing/v
+ isSelectTickets.aspx?cinemacode=9999&txtSessionId=31948
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31948
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eyes Wide Shut @ METROGRAPH
+DTSTART:20270113T213000
+DTEND:20270113T233000
+DESCRIPTION:Dir: Stanley Kubrick (1999)\nhttps://t.metrograph.com/Ticketin
+ g/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31946
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31946
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Parasite @ METROGRAPH
+DTSTART:20270113T214500
+DTEND:20270113T234500
+DESCRIPTION:Dir: Bong Joon Ho (2019)\nhttps://t.metrograph.com/Ticketing/v
+ isSelectTickets.aspx?cinemacode=9999&txtSessionId=31947
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31947
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Tree of Life @ METROGRAPH
+DTSTART:20270114T130000
+DTEND:20270114T150000
+DESCRIPTION:Dir: Terrence  Malick (2011)\nhttps://t.metrograph.com/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31951
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31951
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marie Antoinette @ METROGRAPH
+DTSTART:20270114T133000
+DTEND:20270114T153000
+DESCRIPTION:Dir: Sofia Coppola (2006)\nhttps://t.metrograph.com/Ticketing/
+ visSelectTickets.aspx?cinemacode=9999&txtSessionId=31950
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31950
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Under The Skin @ METROGRAPH
+DTSTART:20270114T154500
+DTEND:20270114T174500
+DESCRIPTION:Dir: Jonathan  Glazer (2013)\nhttps://t.metrograph.com/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31953
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31953
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Magnolia @ METROGRAPH
+DTSTART:20270114T160000
+DTEND:20270114T180000
+DESCRIPTION:Dir: Paul Thomas Anderson (1999)\nhttps://t.metrograph.com/Tic
+ keting/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31952
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31952
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Assault on Precinct 13 @ METROGRAPH
+DTSTART:20270114T180000
+DTEND:20270114T200000
+DESCRIPTION:Dir: John Carpenter (1976)\nhttps://t.metrograph.com/Ticketing
+ /visSelectTickets.aspx?cinemacode=9999&txtSessionId=31954
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chronovisor @ METROGRAPH
+DTSTART:20270114T194000
+DTEND:20270114T214000
+DESCRIPTION:Dir: Jack Auen\, Kevin Walker (2026)\nhttps://t.metrograph.com
+ /Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31955
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31955
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Magnificent Ambersons @ METROGRAPH
+DTSTART:20270114T195000
+DTEND:20270114T215000
+DESCRIPTION:Dir: Orson Welles (1942)\nhttps://t.metrograph.com/Ticketing/v
+ isSelectTickets.aspx?cinemacode=9999&txtSessionId=31956
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31956
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Millennium Mambo @ METROGRAPH
+DTSTART:20270114T214500
+DTEND:20270114T234500
+DESCRIPTION:Dir: Hou Hsiao-hsien (2001)\nhttps://t.metrograph.com/Ticketin
+ g/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31957
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31957
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blade Runner: The Final Cut @ METROGRAPH
+DTSTART:20270114T215000
+DTEND:20270114T235000
+DESCRIPTION:Dir: Ridley Scott (1982)\nhttps://t.metrograph.com/Ticketing/v
+ isSelectTickets.aspx?cinemacode=9999&txtSessionId=31958
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31958
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Godfather @ METROGRAPH
@@ -1361,16 +1593,6 @@ URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
  99&txtSessionId=31851
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Imitation of Life @ METROGRAPH
-DTSTART:20270122T130000
-DTEND:20270122T150000
-DESCRIPTION:Dir: Douglas Sirk (1959)\nhttps://t.metrograph.com/Ticketing/v
- isSelectTickets.aspx?cinemacode=9999&txtSessionId=31893
-LOCATION:METROGRAPH
-URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
- 99&txtSessionId=31893
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Return @ METROGRAPH
 DTSTART:20270122T131500
 DTEND:20270122T151500
@@ -1640,6 +1862,17 @@ DESCRIPTION:Dir: Elaine May (1987)\nhttps://t.metrograph.com/Ticketing/vis
 LOCATION:METROGRAPH
 URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
  99&txtSessionId=31923
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Class Relations @ METROGRAPH
+DTSTART:20270131T110000
+DTEND:20270131T130000
+DESCRIPTION:Dir: Jean-Marie Straub\, Danièle  Huillet (1983)\nhttps://t.m
+ etrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId
+ =31925
+LOCATION:METROGRAPH
+URL:https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=99
+ 99&txtSessionId=31925
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Possible Love - 35MM @ ROXY CINEMA NEW YORK
@@ -2190,281 +2423,6 @@ DESCRIPTION:Dir: N/A (2026)\nhttps://ticketing.uswest.veezi.com/purchase/8
 LOCATION:ROXY CINEMA NEW YORK
 URL:https://ticketing.uswest.veezi.com/purchase/8141?siteToken=tt17e5ajy3v
  48kh5b2kremvnz4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Coward @ IFC CENTER
-DTSTART:20261231T103500
-DTEND:20261231T123500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Coward @ IFC CENTER
-DTSTART:20261231T154500
-DTEND:20261231T174500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Coward @ IFC CENTER
-DTSTART:20261231T184000
-DTEND:20261231T204000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Coward @ IFC CENTER
-DTSTART:20261231T212000
-DTEND:20261231T232000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595096~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Coward (Open Captioning) @ IFC CENTER
-DTSTART:20261231T125000
-DTEND:20261231T145000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=593407~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=593407~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Devils @ IFC CENTER
-DTSTART:20261231T211500
-DTEND:20261231T231500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595111~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595111~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The History of Concrete @ IFC CENTER
-DTSTART:20261231T190500
-DTEND:20261231T210500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595110~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595110~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Josephine @ IFC CENTER
-DTSTART:20261231T162500
-DTEND:20261231T182500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595106~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595106~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ IFC CENTER
-DTSTART:20261231T113000
-DTEND:20261231T133000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ IFC CENTER
-DTSTART:20261231T144500
-DTEND:20261231T164500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ IFC CENTER
-DTSTART:20261231T180000
-DTEND:20261231T200000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ IFC CENTER
-DTSTART:20261231T205500
-DTEND:20261231T225500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595097~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Look Back @ IFC CENTER
-DTSTART:20261231T112500
-DTEND:20261231T132500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Look Back @ IFC CENTER
-DTSTART:20261231T140000
-DTEND:20261231T160000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Look Back @ IFC CENTER
-DTSTART:20261231T163000
-DTEND:20261231T183000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Look Back @ IFC CENTER
-DTSTART:20261231T190000
-DTEND:20261231T210000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Look Back @ IFC CENTER
-DTSTART:20261231T214000
-DTEND:20261231T234000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595094~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Naza @ IFC CENTER
-DTSTART:20261231T142500
-DTEND:20261231T162500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595102~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595102~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Possible Love @ IFC CENTER
-DTSTART:20261231T110000
-DTEND:20261231T130000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595098~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595098~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose @ IFC CENTER
-DTSTART:20261231T105000
-DTEND:20261231T125000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose @ IFC CENTER
-DTSTART:20261231T130000
-DTEND:20261231T150000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose @ IFC CENTER
-DTSTART:20261231T151500
-DTEND:20261231T171500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose @ IFC CENTER
-DTSTART:20261231T173000
-DTEND:20261231T193000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose @ IFC CENTER
-DTSTART:20261231T193500
-DTEND:20261231T213500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595095~8722a542-64c1-4c0b-af02-c3e8a239d769&
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rose (Open Captioning) @ IFC CENTER
-DTSTART:20261231T212500
-DTEND:20261231T232500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
- icketsearchcriteria.aspx?evtinfo=595114~8722a542-64c1-4c0b-af02-c3e8a239d7
- 69&
-LOCATION:IFC CENTER
-URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
- ?evtinfo=595114~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Black Christmas @ IFC CENTER
@@ -4117,143 +4075,279 @@ URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
  ?evtinfo=595822~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TROUBLE IN PARADISE @ FILM FORUM
-DTSTART:20261231T122000
-DTEND:20261231T142000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/trouble-in-paradise
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/trouble-in-paradise
+SUMMARY:Coward @ IFC CENTER
+DTSTART:20270107T103000
+DTEND:20270107T123000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TROUBLE IN PARADISE @ FILM FORUM
-DTSTART:20261231T142000
-DTEND:20261231T162000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/trouble-in-paradise
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/trouble-in-paradise
+SUMMARY:Coward @ IFC CENTER
+DTSTART:20270107T125000
+DTEND:20270107T145000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TROUBLE IN PARADISE @ FILM FORUM
-DTSTART:20261231T163000
-DTEND:20261231T183000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/trouble-in-paradise
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/trouble-in-paradise
+SUMMARY:Coward @ IFC CENTER
+DTSTART:20270107T154500
+DTEND:20270107T174500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TROUBLE IN PARADISE @ FILM FORUM
-DTSTART:20261231T203000
-DTEND:20261231T223000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/trouble-in-paradise
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/trouble-in-paradise
+SUMMARY:Coward @ IFC CENTER
+DTSTART:20270107T183500
+DTEND:20270107T203500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ACCIDENT @ FILM FORUM
-DTSTART:20261231T151000
-DTEND:20261231T171000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/accident-2026
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/accident-2026
+SUMMARY:Coward @ IFC CENTER
+DTSTART:20270107T212000
+DTEND:20270107T232000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595826~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ACCIDENT @ FILM FORUM
-DTSTART:20261231T200000
-DTEND:20261231T220000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/accident-2026
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/accident-2026
+SUMMARY:The Devils @ IFC CENTER
+DTSTART:20270107T215000
+DTEND:20270107T235000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595845~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595845~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TO HOLD A MOUNTAIN @ FILM FORUM
-DTSTART:20261231T125000
-DTEND:20261231T145000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/to-hold-a-mountain
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/to-hold-a-mountain
+SUMMARY:The History of Concrete @ IFC CENTER
+DTSTART:20270107T184500
+DTEND:20270107T204500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595841~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595841~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TO HOLD A MOUNTAIN @ FILM FORUM
-DTSTART:20261231T174000
-DTEND:20261231T194000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/to-hold-a-mountain
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/to-hold-a-mountain
+SUMMARY:Josephine @ IFC CENTER
+DTSTART:20270107T161000
+DTEND:20270107T181000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595837~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595837~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THE FRIEND'S HOUSE IS HERE @ FILM FORUM
-DTSTART:20261231T144000
-DTEND:20261231T164000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/the-friends-house-i
- s-here
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/the-friends-house-is-here
+SUMMARY:La Bola Negra @ IFC CENTER
+DTSTART:20270107T110000
+DTEND:20270107T130000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595829~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595829~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THE FRIEND'S HOUSE IS HERE @ FILM FORUM
-DTSTART:20261231T204000
-DTEND:20261231T224000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/the-friends-house-i
- s-here
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/the-friends-house-is-here
+SUMMARY:La Bola Negra @ IFC CENTER
+DTSTART:20270107T210000
+DTEND:20270107T230000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595829~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595829~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ALL OF A SUDDEN @ FILM FORUM
-DTSTART:20261231T121500
-DTEND:20261231T141500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/all-of-a-sudden
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/all-of-a-sudden
+SUMMARY:La Gradiva @ IFC CENTER
+DTSTART:20270107T103500
+DTEND:20270107T123500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ALL OF A SUDDEN @ FILM FORUM
-DTSTART:20261231T160000
-DTEND:20261231T180000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/all-of-a-sudden
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/all-of-a-sudden
+SUMMARY:La Gradiva @ IFC CENTER
+DTSTART:20270107T144500
+DTEND:20270107T164500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ALL OF A SUDDEN @ FILM FORUM
-DTSTART:20261231T194500
-DTEND:20261231T214500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/all-of-a-sudden
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/all-of-a-sudden
+SUMMARY:La Gradiva @ IFC CENTER
+DTSTART:20270107T180000
+DTEND:20270107T200000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FATHERLAND @ FILM FORUM
-DTSTART:20261231T124000
-DTEND:20261231T144000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/fatherland
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/fatherland
+SUMMARY:La Gradiva @ IFC CENTER
+DTSTART:20270107T210500
+DTEND:20270107T230500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595827~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FATHERLAND @ FILM FORUM
-DTSTART:20261231T165000
-DTEND:20261231T185000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/fatherland
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/fatherland
+SUMMARY:Look Back @ IFC CENTER
+DTSTART:20270107T112500
+DTEND:20270107T132500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FATHERLAND @ FILM FORUM
-DTSTART:20261231T184500
-DTEND:20261231T204500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/fatherland
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/fatherland
+SUMMARY:Look Back @ IFC CENTER
+DTSTART:20270107T140000
+DTEND:20270107T160000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SO THIS IS PARIS @ FILM FORUM
-DTSTART:20261231T183000
-DTEND:20261231T203000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/so-this-is-paris-si
- lent-lubitsch
-LOCATION:FILM FORUM
-URL:https://filmforum.org/film/so-this-is-paris-silent-lubitsch
+SUMMARY:Look Back @ IFC CENTER
+DTSTART:20270107T163000
+DTEND:20270107T183000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Look Back @ IFC CENTER
+DTSTART:20270107T190000
+DTEND:20270107T210000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Look Back @ IFC CENTER
+DTSTART:20270107T213000
+DTEND:20270107T233000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595825~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Naza @ IFC CENTER
+DTSTART:20270107T141500
+DTEND:20270107T161500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595833~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595833~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Possible Love @ IFC CENTER
+DTSTART:20270107T111000
+DTEND:20270107T131000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595828~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595828~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rose @ IFC CENTER
+DTSTART:20270107T131500
+DTEND:20270107T151500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rose @ IFC CENTER
+DTSTART:20270107T152500
+DTEND:20270107T172500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rose @ IFC CENTER
+DTSTART:20270107T173500
+DTEND:20270107T193500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d769&
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rose @ IFC CENTER
+DTSTART:20270107T194500
+DTEND:20270107T214500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://tickets.ifccenter.com/websales/pages/t
+ icketsearchcriteria.aspx?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d7
+ 69&
+LOCATION:IFC CENTER
+URL:https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx
+ ?evtinfo=595831~8722a542-64c1-4c0b-af02-c3e8a239d769&
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UN FLIC @ FILM FORUM
@@ -5023,6 +5117,137 @@ BEGIN:VEVENT
 SUMMARY:FATHERLAND @ FILM FORUM
 DTSTART:20270106T175000
 DTEND:20270106T195000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/fatherland
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UN FLIC @ FILM FORUM
+DTSTART:20270107T122000
+DTEND:20270107T142000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/un-flic
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UN FLIC @ FILM FORUM
+DTSTART:20270107T143000
+DTEND:20270107T163000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/un-flic
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UN FLIC @ FILM FORUM
+DTSTART:20270107T164000
+DTEND:20270107T184000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/un-flic
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UN FLIC @ FILM FORUM
+DTSTART:20270107T185000
+DTEND:20270107T205000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/un-flic
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UN FLIC @ FILM FORUM
+DTSTART:20270107T210000
+DTEND:20270107T230000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/un-flic
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RAISE THE RED LANTERN @ FILM FORUM
+DTSTART:20270107T123000
+DTEND:20270107T143000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/raise-the-red-lante
+ rn
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RAISE THE RED LANTERN @ FILM FORUM
+DTSTART:20270107T151000
+DTEND:20270107T171000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/raise-the-red-lante
+ rn
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RAISE THE RED LANTERN @ FILM FORUM
+DTSTART:20270107T195000
+DTEND:20270107T215000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/raise-the-red-lante
+ rn
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ACCIDENT @ FILM FORUM
+DTSTART:20270107T200000
+DTEND:20270107T220000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/accident-2026
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TO HOLD A MOUNTAIN @ FILM FORUM
+DTSTART:20270107T131500
+DTEND:20270107T151500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/to-hold-a-mountain
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TO HOLD A MOUNTAIN @ FILM FORUM
+DTSTART:20270107T174000
+DTEND:20270107T194000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/to-hold-a-mountain
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ALL OF A SUDDEN @ FILM FORUM
+DTSTART:20270107T121500
+DTEND:20270107T141500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/all-of-a-sudden
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ALL OF A SUDDEN @ FILM FORUM
+DTSTART:20270107T160000
+DTEND:20270107T180000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/all-of-a-sudden
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ALL OF A SUDDEN @ FILM FORUM
+DTSTART:20270107T194500
+DTEND:20270107T214500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/all-of-a-sudden
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FATHERLAND @ FILM FORUM
+DTSTART:20270107T153500
+DTEND:20270107T173500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/fatherland
+LOCATION:FILM FORUM
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FATHERLAND @ FILM FORUM
+DTSTART:20270107T175000
+DTEND:20270107T195000
 DESCRIPTION:Dir: N/A (N/A)\nhttps://filmforum.org/film/fatherland
 LOCATION:FILM FORUM
 URL:https://filmforum.org/film/fatherland
@@ -7155,31 +7380,54 @@ URL:https://anthologyfilmarchives.org/film_screenings/calendar?view=list&m
  onth=02&year=2027#showing-62679
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden @ FILM AT LINCOLN CENTER
-DTSTART:20261231T121500
-DTEND:20261231T141500
-DESCRIPTION:Dir: Ryûsuke Hamaguchi (2026)\nhttps://www.filmlinc.org/films
- /all-of-a-sudden/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/all-of-a-sudden/
+SUMMARY:BLACK GIRL @ ANTHOLOGY FILM ARCHIVES
+DTSTART:20270301T183000
+DTEND:20270301T203000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://anthologyfilmarchives.org/film_screeni
+ ngs/calendar?view=list&month=03&year=2027#showing-62730
+LOCATION:ANTHOLOGY FILM ARCHIVES
+URL:https://anthologyfilmarchives.org/film_screenings/calendar?view=list&m
+ onth=03&year=2027#showing-62730
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden @ FILM AT LINCOLN CENTER
-DTSTART:20261231T160000
-DTEND:20261231T180000
-DESCRIPTION:Dir: Ryûsuke Hamaguchi (2026)\nhttps://www.filmlinc.org/films
- /all-of-a-sudden/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/all-of-a-sudden/
+SUMMARY:ONE LAST LOOK @ ANTHOLOGY FILM ARCHIVES
+DTSTART:20270301T210000
+DTEND:20270301T230000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://anthologyfilmarchives.org/film_screeni
+ ngs/calendar?view=list&month=03&year=2027#showing-62752
+LOCATION:ANTHOLOGY FILM ARCHIVES
+URL:https://anthologyfilmarchives.org/film_screenings/calendar?view=list&m
+ onth=03&year=2027#showing-62752
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden @ FILM AT LINCOLN CENTER
-DTSTART:20261231T194500
-DTEND:20261231T214500
-DESCRIPTION:Dir: Ryûsuke Hamaguchi (2026)\nhttps://www.filmlinc.org/films
- /all-of-a-sudden/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/all-of-a-sudden/
+SUMMARY:HARLEM THEATER @ ANTHOLOGY FILM ARCHIVES
+DTSTART:20270302T181500
+DTEND:20270302T201500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://anthologyfilmarchives.org/film_screeni
+ ngs/calendar?view=list&month=03&year=2027#showing-62736
+LOCATION:ANTHOLOGY FILM ARCHIVES
+URL:https://anthologyfilmarchives.org/film_screenings/calendar?view=list&m
+ onth=03&year=2027#showing-62736
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BLUES FOR MR. CHARLIE / DUTCHMAN @ ANTHOLOGY FILM ARCHIVES
+DTSTART:20270302T204500
+DTEND:20270302T224500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://anthologyfilmarchives.org/film_screeni
+ ngs/calendar?view=list&month=03&year=2027#showing-62739
+LOCATION:ANTHOLOGY FILM ARCHIVES
+URL:https://anthologyfilmarchives.org/film_screenings/calendar?view=list&m
+ onth=03&year=2027#showing-62739
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FENCES @ ANTHOLOGY FILM ARCHIVES
+DTSTART:20270303T190000
+DTEND:20270303T210000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://anthologyfilmarchives.org/film_screeni
+ ngs/calendar?view=list&month=03&year=2027#showing-62768
+LOCATION:ANTHOLOGY FILM ARCHIVES
+URL:https://anthologyfilmarchives.org/film_screenings/calendar?view=list&m
+ onth=03&year=2027#showing-62768
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:All of a Sudden @ FILM AT LINCOLN CENTER
@@ -7263,6 +7511,24 @@ LOCATION:FILM AT LINCOLN CENTER
 URL:https://www.filmlinc.org/films/all-of-a-sudden/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:All of a Sudden @ FILM AT LINCOLN CENTER
+DTSTART:20270106T121000
+DTEND:20270106T141000
+DESCRIPTION:Dir: Ryûsuke Hamaguchi (2026)\nhttps://www.filmlinc.org/films
+ /all-of-a-sudden/
+LOCATION:FILM AT LINCOLN CENTER
+URL:https://www.filmlinc.org/films/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden @ FILM AT LINCOLN CENTER
+DTSTART:20270106T190000
+DTEND:20270106T210000
+DESCRIPTION:Dir: Ryûsuke Hamaguchi (2026)\nhttps://www.filmlinc.org/films
+ /all-of-a-sudden/
+LOCATION:FILM AT LINCOLN CENTER
+URL:https://www.filmlinc.org/films/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Clarissa @ FILM AT LINCOLN CENTER
 DTSTART:20270121T180000
 DTEND:20270121T200000
@@ -7279,15 +7545,6 @@ DESCRIPTION:Dir: Arie Esiri and Chuko Esiri (2026)\nhttps://www.filmlinc.o
  rg/films/clarissa/
 LOCATION:FILM AT LINCOLN CENTER
 URL:https://www.filmlinc.org/films/clarissa/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fatherland @ FILM AT LINCOLN CENTER
-DTSTART:20261231T130000
-DTEND:20261231T150000
-DESCRIPTION:Dir: Paweł Pawlikowski (2026)\nhttps://www.filmlinc.org/films
- /fatherland/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/fatherland/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Goodbye South\, Goodbye @ FILM AT LINCOLN CENTER
@@ -7507,42 +7764,6 @@ URL:https://www.filmlinc.org/films/goodbye-south-goodbye/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
-DTSTART:20261231T121500
-DTEND:20261231T141500
-DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
- adiva/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/la-gradiva/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
-DTSTART:20261231T151500
-DTEND:20261231T171500
-DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
- adiva/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/la-gradiva/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
-DTSTART:20261231T181500
-DTEND:20261231T201500
-DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
- adiva/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/la-gradiva/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
-DTSTART:20261231T211500
-DTEND:20261231T231500
-DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
- adiva/
-LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/la-gradiva/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
 DTSTART:20270101T151500
 DTEND:20270101T171500
 DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
@@ -7677,31 +7898,31 @@ LOCATION:FILM AT LINCOLN CENTER
 URL:https://www.filmlinc.org/films/la-gradiva/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Minotaur @ FILM AT LINCOLN CENTER
-DTSTART:20261231T150000
-DTEND:20261231T170000
-DESCRIPTION:Dir: Andrey Zvyagintsev (2026)\nhttps://www.filmlinc.org/films
- /minotaur/
+SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
+DTSTART:20270106T151500
+DTEND:20270106T171500
+DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
+ adiva/
 LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/minotaur/
+URL:https://www.filmlinc.org/films/la-gradiva/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Minotaur @ FILM AT LINCOLN CENTER
-DTSTART:20261231T180000
-DTEND:20261231T200000
-DESCRIPTION:Dir: Andrey Zvyagintsev (2026)\nhttps://www.filmlinc.org/films
- /minotaur/
+SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
+DTSTART:20270106T181500
+DTEND:20270106T201500
+DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
+ adiva/
 LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/minotaur/
+URL:https://www.filmlinc.org/films/la-gradiva/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Minotaur @ FILM AT LINCOLN CENTER
-DTSTART:20261231T204500
-DTEND:20261231T224500
-DESCRIPTION:Dir: Andrey Zvyagintsev (2026)\nhttps://www.filmlinc.org/films
- /minotaur/
+SUMMARY:La Gradiva @ FILM AT LINCOLN CENTER
+DTSTART:20270106T211500
+DTEND:20270106T231500
+DESCRIPTION:Dir: Marine Atlan (2026)\nhttps://www.filmlinc.org/films/la-gr
+ adiva/
 LOCATION:FILM AT LINCOLN CENTER
-URL:https://www.filmlinc.org/films/minotaur/
+URL:https://www.filmlinc.org/films/la-gradiva/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minotaur @ FILM AT LINCOLN CENTER
@@ -7785,6 +8006,24 @@ LOCATION:FILM AT LINCOLN CENTER
 URL:https://www.filmlinc.org/films/minotaur/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Minotaur @ FILM AT LINCOLN CENTER
+DTSTART:20270106T121500
+DTEND:20270106T141500
+DESCRIPTION:Dir: Andrey Zvyagintsev (2026)\nhttps://www.filmlinc.org/films
+ /minotaur/
+LOCATION:FILM AT LINCOLN CENTER
+URL:https://www.filmlinc.org/films/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minotaur @ FILM AT LINCOLN CENTER
+DTSTART:20270106T160000
+DTEND:20270106T180000
+DESCRIPTION:Dir: Andrey Zvyagintsev (2026)\nhttps://www.filmlinc.org/films
+ /minotaur/
+LOCATION:FILM AT LINCOLN CENTER
+URL:https://www.filmlinc.org/films/minotaur/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Congress @ FILM AT LINCOLN CENTER
 DTSTART:20270222T190000
 DTEND:20270222T210000
@@ -7801,227 +8040,6 @@ DESCRIPTION:Dir: Paul Wegener and Carl Boese (1920)\nhttps://www.filmlinc.
  org/films/the-golem/
 LOCATION:FILM AT LINCOLN CENTER
 URL:https://www.filmlinc.org/films/the-golem/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore @ BAM
-DTSTART:20261231T130000
-DTEND:20261231T150000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60272
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60272
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf @ BAM
-DTSTART:20261231T132000
-DTEND:20261231T152000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60020
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf @ BAM
-DTSTART:20261231T161000
-DTEND:20261231T181000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60020
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf @ BAM
-DTSTART:20261231T185000
-DTEND:20261231T205000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60020
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tender Loving Care @ BAM
-DTSTART:20261231T131000
-DTEND:20261231T151000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60397
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60397
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tender Loving Care @ BAM
-DTSTART:20261231T160000
-DTEND:20261231T180000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60397
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60397
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tender Loving Care @ BAM
-DTSTART:20261231T184000
-DTEND:20261231T204000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60397
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60397
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut @ BAM
-DTSTART:20261231T133000
-DTEND:20261231T153000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60211
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut @ BAM
-DTSTART:20261231T163000
-DTEND:20261231T183000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60211
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut @ BAM
-DTSTART:20261231T190000
-DTEND:20261231T210000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60211
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden @ BAM
-DTSTART:20261231T174500
-DTEND:20261231T194500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
- performanceHeader
-LOCATION:BAM
-URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three @ BAM
-DTSTART:20261231T130000
-DTEND:20261231T150000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/59536
-LOCATION:BAM
-URL:https://commerce.bam.org/production/59536
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three @ BAM
-DTSTART:20261231T162000
-DTEND:20261231T182000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/59536
-LOCATION:BAM
-URL:https://commerce.bam.org/production/59536
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dune: Part Three @ BAM
-DTSTART:20261231T183000
-DTEND:20261231T203000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/59536
-LOCATION:BAM
-URL:https://commerce.bam.org/production/59536
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wild Horse Nine @ BAM
-DTSTART:20261231T131500
-DTEND:20261231T151500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/wild-horse-nine#
- performanceHeader
-LOCATION:BAM
-URL:https://www.bam.org/film/2026/wild-horse-nine#performanceHeader
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wild Horse Nine @ BAM
-DTSTART:20261231T151500
-DTEND:20261231T171500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/wild-horse-nine#
- performanceHeader
-LOCATION:BAM
-URL:https://www.bam.org/film/2026/wild-horse-nine#performanceHeader
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid @ BAM
-DTSTART:20261231T160000
-DTEND:20261231T180000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/club-kid#perform
- anceHeader
-LOCATION:BAM
-URL:https://www.bam.org/film/2026/club-kid#performanceHeader
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid @ BAM
-DTSTART:20261231T184500
-DTEND:20261231T204500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/club-kid#perform
- anceHeader
-LOCATION:BAM
-URL:https://www.bam.org/film/2026/club-kid#performanceHeader
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Elsinore @ BAM
-DTSTART:20270101T165000
-DTEND:20270101T185000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60272
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60272
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut @ BAM
-DTSTART:20270101T133000
-DTEND:20270101T153000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60211
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut @ BAM
-DTSTART:20270101T163000
-DTEND:20270101T183000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60211
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut @ BAM
-DTSTART:20270101T190000
-DTEND:20270101T210000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60211
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut @ BAM
-DTSTART:20270101T212000
-DTEND:20270101T232000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60211
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf @ BAM
-DTSTART:20270101T132000
-DTEND:20270101T152000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60020
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf @ BAM
-DTSTART:20270101T161000
-DTEND:20270101T181000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60020
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf @ BAM
-DTSTART:20270101T185000
-DTEND:20270101T205000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60020
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf @ BAM
-DTSTART:20270101T213000
-DTEND:20270101T233000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
-LOCATION:BAM
-URL:https://commerce.bam.org/production/60020
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tender Loving Care @ BAM
@@ -8056,6 +8074,38 @@ LOCATION:BAM
 URL:https://commerce.bam.org/production/60397
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Werwulf @ BAM
+DTSTART:20270101T132000
+DTEND:20270101T152000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
+LOCATION:BAM
+URL:https://commerce.bam.org/production/60020
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf @ BAM
+DTSTART:20270101T161000
+DTEND:20270101T181000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
+LOCATION:BAM
+URL:https://commerce.bam.org/production/60020
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf @ BAM
+DTSTART:20270101T185000
+DTEND:20270101T205000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
+LOCATION:BAM
+URL:https://commerce.bam.org/production/60020
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Werwulf @ BAM
+DTSTART:20270101T213000
+DTEND:20270101T233000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60020
+LOCATION:BAM
+URL:https://commerce.bam.org/production/60020
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dune: Part Three @ BAM
 DTSTART:20270101T130000
 DTEND:20270101T150000
@@ -8080,40 +8130,36 @@ LOCATION:BAM
 URL:https://commerce.bam.org/production/59536
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden @ BAM
-DTSTART:20270101T130000
-DTEND:20270101T150000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
- performanceHeader
+SUMMARY:The Debut @ BAM
+DTSTART:20270101T133000
+DTEND:20270101T153000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
 LOCATION:BAM
-URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
+URL:https://commerce.bam.org/production/60211
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden @ BAM
-DTSTART:20270101T191500
-DTEND:20270101T211500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
- performanceHeader
+SUMMARY:The Debut @ BAM
+DTSTART:20270101T163000
+DTEND:20270101T183000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
 LOCATION:BAM
-URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
+URL:https://commerce.bam.org/production/60211
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wild Horse Nine @ BAM
-DTSTART:20270101T131500
-DTEND:20270101T151500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/wild-horse-nine#
- performanceHeader
+SUMMARY:The Debut @ BAM
+DTSTART:20270101T190000
+DTEND:20270101T210000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
 LOCATION:BAM
-URL:https://www.bam.org/film/2026/wild-horse-nine#performanceHeader
+URL:https://commerce.bam.org/production/60211
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wild Horse Nine @ BAM
-DTSTART:20270101T161500
-DTEND:20270101T181500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/wild-horse-nine#
- performanceHeader
+SUMMARY:The Debut @ BAM
+DTSTART:20270101T212000
+DTEND:20270101T232000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60211
 LOCATION:BAM
-URL:https://www.bam.org/film/2026/wild-horse-nine#performanceHeader
+URL:https://commerce.bam.org/production/60211
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Club Kid @ BAM
@@ -8134,9 +8180,45 @@ LOCATION:BAM
 URL:https://www.bam.org/film/2026/club-kid#performanceHeader
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wild Horse Nine @ BAM
+DTSTART:20270101T131500
+DTEND:20270101T151500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/wild-horse-nine#
+ performanceHeader
+LOCATION:BAM
+URL:https://www.bam.org/film/2026/wild-horse-nine#performanceHeader
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wild Horse Nine @ BAM
+DTSTART:20270101T161500
+DTEND:20270101T181500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/wild-horse-nine#
+ performanceHeader
+LOCATION:BAM
+URL:https://www.bam.org/film/2026/wild-horse-nine#performanceHeader
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden @ BAM
+DTSTART:20270101T130000
+DTEND:20270101T150000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
+ performanceHeader
+LOCATION:BAM
+URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden @ BAM
+DTSTART:20270101T191500
+DTEND:20270101T211500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
+ performanceHeader
+LOCATION:BAM
+URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Elsinore @ BAM
-DTSTART:20270102T165000
-DTEND:20270102T185000
+DTSTART:20270101T165000
+DTEND:20270101T185000
 DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60272
 LOCATION:BAM
 URL:https://commerce.bam.org/production/60272
@@ -8230,24 +8312,6 @@ LOCATION:BAM
 URL:https://commerce.bam.org/production/60397
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:All of a Sudden @ BAM
-DTSTART:20270102T130000
-DTEND:20270102T150000
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
- performanceHeader
-LOCATION:BAM
-URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden @ BAM
-DTSTART:20270102T191500
-DTEND:20270102T211500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
- performanceHeader
-LOCATION:BAM
-URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Debut @ BAM
 DTSTART:20270102T133000
 DTEND:20270102T153000
@@ -8280,6 +8344,24 @@ LOCATION:BAM
 URL:https://commerce.bam.org/production/60211
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Club Kid @ BAM
+DTSTART:20270102T184500
+DTEND:20270102T204500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/club-kid#perform
+ anceHeader
+LOCATION:BAM
+URL:https://www.bam.org/film/2026/club-kid#performanceHeader
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Club Kid @ BAM
+DTSTART:20270102T211500
+DTEND:20270102T231500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/club-kid#perform
+ anceHeader
+LOCATION:BAM
+URL:https://www.bam.org/film/2026/club-kid#performanceHeader
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wild Horse Nine @ BAM
 DTSTART:20270102T131500
 DTEND:20270102T151500
@@ -8298,22 +8380,30 @@ LOCATION:BAM
 URL:https://www.bam.org/film/2026/wild-horse-nine#performanceHeader
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Club Kid @ BAM
-DTSTART:20270102T184500
-DTEND:20270102T204500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/club-kid#perform
- anceHeader
+SUMMARY:All of a Sudden @ BAM
+DTSTART:20270102T130000
+DTEND:20270102T150000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
+ performanceHeader
 LOCATION:BAM
-URL:https://www.bam.org/film/2026/club-kid#performanceHeader
+URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Club Kid @ BAM
-DTSTART:20270102T211500
-DTEND:20270102T231500
-DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/club-kid#perform
- anceHeader
+SUMMARY:All of a Sudden @ BAM
+DTSTART:20270102T191500
+DTEND:20270102T211500
+DESCRIPTION:Dir: N/A (N/A)\nhttps://www.bam.org/film/2026/all-of-a-sudden#
+ performanceHeader
 LOCATION:BAM
-URL:https://www.bam.org/film/2026/club-kid#performanceHeader
+URL:https://www.bam.org/film/2026/all-of-a-sudden#performanceHeader
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elsinore @ BAM
+DTSTART:20270102T165000
+DTEND:20270102T185000
+DESCRIPTION:Dir: N/A (N/A)\nhttps://commerce.bam.org/production/60272
+LOCATION:BAM
+URL:https://commerce.bam.org/production/60272
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Werwulf @ BAM
